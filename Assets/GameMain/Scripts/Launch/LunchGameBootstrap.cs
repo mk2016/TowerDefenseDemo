@@ -157,10 +157,22 @@ namespace Flower
         private void DoQuickLogin()
         {
             SetProgress(0.6f, "自动登录...");
+
+            // 账号 UI 模块须在 QuickLogin 之前准备好（QuickLogin 失败时账号 UI 也需可用）
+            var profilesProvider = new GPCLoginTypeProfilesProvider();
+            profilesProvider.Add(GPCLoginType.GPCAccount, new GPCAccountProfileDelegateImpl());
+            profilesProvider.Add(GPCLoginType.Guest, new GPCDeviceAccountProfileDelegateImpl());
+            KungfuInstance.Get().PrepareBravoAccountUI(profilesProvider, preparedAccountUI =>
+            {
+                var accountUI = KungfuInstance.Get().GetPreparedAccountUI();
+                accountUI.SetDidSetupUIListener(new USDKAccountDidSetupUIListenerImpl());
+                accountUI.SetAccountManagerUIListener(new USDKAccountManagerUIListenerImpl());
+                accountUI.SetAccountOptionalListener(new USDKAccountManagerUIListenerImpl());
+            });
+
             KungfuInstance.Get().QuickLogin(new USDKQuickLoginListenerUIImpl(
                 session =>
                 {
-                    // 登录成功 → Startup
                     SetProgress(0.8f, "启动游戏服务...");
                     KungfuInstance.Get().Startup();
                     OnInitComplete();
@@ -177,14 +189,7 @@ namespace Flower
         // ─────────────────────────────────────────────
         private void OnInitComplete()
         {
-            // 结束 CPD 启动诊断
             GPCClientPerformanceDiagnosisKit.GetPreparedClientPerformanceDiagnosis().GameLaunchDiagnosis().End();
-
-            // 准备账号 UI 模块
-            var profilesProvider = new GPCLoginTypeProfilesProvider();
-            profilesProvider.Add(GPCLoginType.GPCAccount, new GPCAccountProfileDelegateImpl());
-            profilesProvider.Add(GPCLoginType.Guest, new GPCDeviceAccountProfileDelegateImpl());
-            KungfuInstance.Get().PrepareBravoAccountUI(profilesProvider, null);
 
             SetProgress(1f, "加载完成！");
             SceneManager.LoadScene("GameStart");

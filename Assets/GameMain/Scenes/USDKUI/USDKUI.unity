@@ -177,7 +177,6 @@ GameObject:
   - component: {fileID: 2000002}
   - component: {fileID: 2000003}
   - component: {fileID: 2000004}
-  - component: {fileID: 2000005}
   - component: {fileID: 2000006}
   m_Layer: 5
   m_Name: Canvas
@@ -248,21 +247,6 @@ MonoBehaviour:
   m_FallbackScreenDPI: 96
   m_DefaultSpriteDPI: 96
   m_DynamicPixelsPerUnit: 1
---- !u!114 &2000005
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2000001}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: dc42784cf147c0c48a680349f1a0e2d2, type: 3}
-  m_Name:
-  m_EditorClassIdentifier:
-  m_FirstSelected: {fileID: 0}
-  m_sendNavigationEvents: 1
-  m_DragThreshold: 10
 --- !u!114 &2000006
 MonoBehaviour:
   m_ObjectHideFlags: 0
