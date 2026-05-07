@@ -1,0 +1,121 @@
+{
+  "checkUnitySetting": {
+    "onOff": true
+  },
+  "mainActivity": {
+    "onOff": true
+  },
+  "hardwareAccelerated": {
+    "onOff": true
+  },
+  "debuggable": {
+    "onOff": false
+  },
+  "permission": {
+    "onOff": true,
+    "googleGmsAdId": true,
+    "accessNetworkState": true,
+    "accessWifiState": true,
+    "postNotification": false,
+    "recordAudio": false,
+    "readMediaAudio": false,
+    "readCalendar": false,
+    "writeCalendar": false,
+    "camera": false,
+    "readMediaVisualUserSelected": false,
+    "readMediaImages": false,
+    "readMediaVideo": false,
+    "readExternalStorage": false,
+    "writeExternalStorage": false,
+    "billing": false
+  },
+  "videoPreview": {
+    "onOff": true
+  },
+  "passportWebOrientation": {
+    "onOff": true
+  },
+  "fcm": {
+    "onOff": true,
+    "fcmEnable": true,
+    "getuiEnable": false,
+    "getuiChannelHuawei": false,
+    "getuiChannelXiaomi": false,
+    "getuiChannelOppo": false,
+    "getuiChannelVivo": false,
+    "getuiChannelMZ": false,
+    "getuiChannelHonor": false,
+    "getuiChannelUPS": false,
+    "pushSmallIconPath": "",
+    "pushLargeIconPath": "",
+    "pushCustomIcon": false,
+    "appsflyerUninstall": true,
+    "appsflyerOaid": false,
+    "isCustomMsgService": false,
+    "customMsgServiceJavaName": ""
+  },
+  "googlePlayLogin": {
+    "onOff": true,
+    "googleClientId": null,
+    "googlePlayLoginSDK": false
+  },
+  "googlePlayPay": {
+    "onOff": true,
+    "googlePlayCoreV2": true,
+    "newReview": true,
+    "usedUMP": false
+  },
+  "googlePlayGameService": {
+    "onOff": false,
+    "gameServicesProjectId": null
+  },
+  "huaweiPay": {
+    "onOff": false,
+    "huaweiAdsIdentifier": false
+  },
+  "samsung": {
+    "onOff": false
+  },
+  "xiaomiPay": {
+    "onOff": false,
+    "isTest": false
+  },
+  "ruStore": {
+    "onOff": false,
+    "addGradle": false,
+    "addSchme": null
+  },
+  "mainlandChina": {
+    "onOff": false,
+    "usePaySubModule": false,
+    "wechatPay": false,
+    "wechatAppId": null,
+    "wechatAppBundleId": null,
+    "alipay": false
+  },
+  "speechToText": {
+    "onOff": false,
+    "microsoft": false,
+    "google": false
+  },
+  "VKontakte": {
+    "onOff": false,
+    "VKAppId": null,
+    "newSdk": false
+  },
+  "facebook": {
+    "onOff": false,
+    "appId": null,
+    "clientToken": null
+  },
+  "adConfig": {
+    "onOff": false,
+    "channelFlagText": null
+  },
+  "fixBuild": {
+    "onOff": false,
+    "modifyLauncherManifest": false,
+    "removeManifestPackage": false,
+    "gradleAddNamespace": false
+  }
+}
