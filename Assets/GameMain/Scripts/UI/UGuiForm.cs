@@ -131,7 +131,14 @@ namespace Flower
 
             m_CanvasGroup.alpha = 0f;
             StopAllCoroutines();
-            StartCoroutine(m_CanvasGroup.FadeToAlpha(1f, FadeTime));
+            if (gameObject.activeInHierarchy)
+            {
+                StartCoroutine(m_CanvasGroup.FadeToAlpha(1f, FadeTime));
+            }
+            else
+            {
+                m_CanvasGroup.alpha = 1f;
+            }
         }
 
 #if UNITY_2017_3_OR_NEWER
@@ -162,7 +169,14 @@ namespace Flower
 
             m_CanvasGroup.alpha = 0f;
             StopAllCoroutines();
-            StartCoroutine(m_CanvasGroup.FadeToAlpha(1f, FadeTime));
+            if (gameObject.activeInHierarchy)
+            {
+                StartCoroutine(m_CanvasGroup.FadeToAlpha(1f, FadeTime));
+            }
+            else
+            {
+                m_CanvasGroup.alpha = 1f;
+            }
         }
 
 #if UNITY_2017_3_OR_NEWER

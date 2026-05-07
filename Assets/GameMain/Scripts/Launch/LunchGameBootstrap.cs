@@ -12,6 +12,7 @@ using GPC.Modules.Operations;
 using GPC.Modules.RemoteNotification;
 using GPC.Modules.UIModule.VO;
 using GPC.Modules.WebView;
+using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
@@ -81,22 +82,26 @@ namespace Flower
         private void InitializeSDKAndUI()
         {
             SetProgress(0.1f, "初始化 SDK UI...");
+            StartCoroutine(LoadUSDKUISceneThenInitialize());
+        }
+
+        private IEnumerator LoadUSDKUISceneThenInitialize()
+        {
+            // Additive 加载持久化 USDKUI 场景，使 USDK UI 根节点在整个游戏生命周期内保持存活
+            var op = SceneManager.LoadSceneAsync("USDKUI", LoadSceneMode.Additive);
+            yield return op;
 
             KungfuInstance.Get().Initialize(error =>
             {
-                // 初始化 UI 组件（SlateGrey 主题，横屏）
-                // 挂载节点需要是场景中的 Canvas GameObject
-                var uiRoot = GameObject.Find("Canvas");
+                var uiRoot = USDKUIScene.Instance.UICanvas.gameObject;
                 var resourceProvider = new GPCDefaultThemeProviderFromResource(
                     GPCThemeStyle.SlateGrey,
                     false   // 横屏：false；竖屏：true
                 );
                 KungfuInstance.Get().PrepareBravoUIModuleFromResource(resourceProvider, "", uiRoot);
 
-                // 启动 CPD 游戏启动诊断
                 GPCClientPerformanceDiagnosisKit.GetPreparedClientPerformanceDiagnosis().GameLaunchDiagnosis().Start();
 
-                // Step 3: 检查协议
                 CheckAgreements();
             });
         }
