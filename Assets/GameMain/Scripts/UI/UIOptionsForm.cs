@@ -1,5 +1,6 @@
 ﻿using System.Collections;
 using System.Collections.Generic;
+using GPC.Framework;
 using UnityEngine;
 using UnityEngine.UI;
 using UnityGameFramework.Runtime;
@@ -126,7 +127,11 @@ namespace Flower
 
         private void OnAccountButtonClick()
         {
-            // TODO: 调用 USDK 账号管理界面
+            var accountUI = KungfuInstance.Get().GetPreparedAccountUI();
+            accountUI.SetDidSetupUIListener(new USDKAccountDidSetupUIListenerImpl());
+            accountUI.SetAccountManagerUIListener(new USDKAccountManagerUIListenerImpl());
+            accountUI.SetAccountOptionalListener(new USDKAccountManagerUIListenerImpl());
+            accountUI.ShowProfileManagementPanel();
         }
 
         private void CancelLanguageChange()

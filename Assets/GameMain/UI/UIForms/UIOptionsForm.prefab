@@ -1539,7 +1539,7 @@ MonoBehaviour:
   tipsGO: {fileID: 3790959583307064935}
   confirmButton: {fileID: 2126677660447384832}
   cancelButton: {fileID: 1749563566181394433}
-  accountButton: {fileID: 0}
+  accountButton: {fileID: 1111111111111111104}
 --- !u!1 &6776183599785193763
 GameObject:
   m_ObjectHideFlags: 0

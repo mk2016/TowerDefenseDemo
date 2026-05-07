@@ -3,6 +3,8 @@ using GPC.Core.Configuration;
 using GPC.Core.Error;
 using GPC.Framework;
 using GPC.Framework.VO;
+using GPC.Modules.Account.Delegate;
+using GPC.Modules.Account.VO;
 using GPC.Modules.AgreementSigning.VO;
 using GPC.Modules.AppConf.VO;
 using GPC.Modules.ClientPerformanceDiagnosis;
@@ -172,6 +174,12 @@ namespace Flower
         {
             // 结束 CPD 启动诊断
             GPCClientPerformanceDiagnosisKit.GetPreparedClientPerformanceDiagnosis().GameLaunchDiagnosis().End();
+
+            // 准备账号 UI 模块
+            var profilesProvider = new GPCLoginTypeProfilesProvider();
+            profilesProvider.Add(GPCLoginType.GPCAccount, new GPCAccountProfileDelegateImpl());
+            profilesProvider.Add(GPCLoginType.Guest, new GPCDeviceAccountProfileDelegateImpl());
+            KungfuInstance.Get().PrepareBravoAccountUI(profilesProvider, null);
 
             SetProgress(1f, "加载完成！");
             SceneManager.LoadScene("GameStart");
