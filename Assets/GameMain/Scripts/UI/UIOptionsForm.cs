@@ -28,6 +28,7 @@ namespace Flower
         public GameObject tipsGO;
         public Button confirmButton;
         public Button cancelButton;
+        public Button accountButton;
 
         private Language currentLanguage;
         private Language selectLanguage;
@@ -49,6 +50,7 @@ namespace Flower
 
             confirmButton.onClick.AddListener(OnConfirmButtonClick);
             cancelButton.onClick.AddListener(OnCancelButtonClick);
+            accountButton.onClick.AddListener(OnAccountButtonClick);
         }
 
         protected override void OnOpen(object userData)
@@ -120,6 +122,11 @@ namespace Flower
             GameEntry.Sound.PlaySound(EnumSound.ui_sound_back);
             CancelLanguageChange();
             tipsGO.SetActive(false);
+        }
+
+        private void OnAccountButtonClick()
+        {
+            // TODO: 调用 USDK 账号管理界面
         }
 
         private void CancelLanguageChange()
