@@ -6,36 +6,13 @@
         private DRAssetsPath dRAssetsPath;
         private ItemGroupData itemGroupData;
 
-        public int Id
-        {
-            get
-            {
-                return dRItem.Id;
-            }
-        }
-        public string Name
-        {
-            get
-            {
-                return dRItem.Name;
-            }
-        }
+        public int Id => dRItem.Id;
 
-        public string AssetPath
-        {
-            get
-            {
-                return dRAssetsPath.AssetPath;
-            }
-        }
+        public string Name => dRItem.Name;
 
-        public ItemGroupData ItemGroupData
-        {
-            get
-            {
-                return itemGroupData;
-            }
-        }
+        public string AssetPath => dRAssetsPath.AssetPath;
+
+        public ItemGroupData ItemGroupData => itemGroupData;
 
         public ItemData(DRItem dRItem, DRAssetsPath dRAssetsPath, ItemGroupData itemGroupData)
         {

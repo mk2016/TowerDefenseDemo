@@ -6,29 +6,11 @@
         private DRItemGroup dRItemGroup;
         private PoolParamData poolParamData;
 
-        public int Id
-        {
-            get
-            {
-                return dRItemGroup.Id;
-            }
-        }
+        public int Id => dRItemGroup.Id;
 
-        public string Name
-        {
-            get
-            {
-                return dRItemGroup.Name;
-            }
-        }
+        public string Name => dRItemGroup.Name;
 
-        public PoolParamData PoolParamData
-        {
-            get
-            {
-                return poolParamData;
-            }
-        }
+        public PoolParamData PoolParamData => poolParamData;
 
         public ItemGroupData(DRItemGroup dRItemGroup, PoolParamData poolParamData)
         {

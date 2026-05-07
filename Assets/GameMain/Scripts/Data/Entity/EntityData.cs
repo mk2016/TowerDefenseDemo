@@ -7,36 +7,13 @@ namespace Flower.Data
         private DRAssetsPath dRAssetsPath;
         private EntityGroupData entityGroupData;
 
-        public int Id
-        {
-            get
-            {
-                return dREntity.Id;
-            }
-        }
-        public string Name
-        {
-            get
-            {
-                return dREntity.Name;
-            }
-        }
+        public int Id => dREntity.Id;
 
-        public string AssetPath
-        {
-            get
-            {
-                return dRAssetsPath.AssetPath;
-            }
-        }
+        public string Name => dREntity.Name;
 
-        public EntityGroupData EntityGroupData
-        {
-            get
-            {
-                return entityGroupData;
-            }
-        }
+        public string AssetPath => dRAssetsPath.AssetPath;
+
+        public EntityGroupData EntityGroupData => entityGroupData;
 
         public EntityData(DREntity dREntity, DRAssetsPath dRAssetsPath, EntityGroupData entityGroupData)
         {

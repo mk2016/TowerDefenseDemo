@@ -1,7 +1,4 @@
-﻿using System.Collections;
-using System.Collections.Generic;
-using UnityEngine;
-using GameFramework.Data;
+﻿using System.Collections.Generic;
 using GameFramework.DataTable;
 using UnityGameFramework.Runtime;
 using GameFramework.Event;
@@ -20,37 +17,15 @@ namespace Flower.Data
 
         private EnumLevelState stateBeforePause;
 
-        public EnumLevelState LevelState
-        {
-            get;
-            private set;
-        }
+        public EnumLevelState LevelState { get; private set; }
 
-        public Level CurrentLevel
-        {
-            get;
-            private set;
-        }
+        public Level CurrentLevel { get; private set; }
 
-        public int CurrentLevelIndex
-        {
-            get;
-            private set;
-        }
+        public int CurrentLevelIndex { get; private set; }
 
-        public int MaxLevel
-        {
-            get;
-            private set;
-        }
+        public int MaxLevel { get; private set; }
 
-        public bool IsInLevel
-        {
-            get
-            {
-                return CurrentLevelIndex != NONE_LEVEL_INDEX;
-            }
-        }
+        public bool IsInLevel => CurrentLevelIndex != NONE_LEVEL_INDEX;
 
         protected override void OnInit()
         {

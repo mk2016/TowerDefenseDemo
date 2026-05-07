@@ -6,29 +6,11 @@ namespace Flower.Data
         private DREntityGroup dREntityGroup;
         private PoolParamData poolParamData;
 
-        public int Id
-        {
-            get
-            {
-                return dREntityGroup.Id;
-            }
-        }
+        public int Id => dREntityGroup.Id;
 
-        public string Name
-        {
-            get
-            {
-                return dREntityGroup.Name;
-            }
-        }
+        public string Name => dREntityGroup.Name;
 
-        public PoolParamData PoolParamData
-        {
-            get
-            {
-                return poolParamData;
-            }
-        }
+        public PoolParamData PoolParamData => poolParamData;
 
         public EntityGroupData(DREntityGroup dREntityGroup, PoolParamData poolParamData)
         {

@@ -1,10 +1,4 @@
-﻿using System.Collections;
-using System.Collections.Generic;
-using UnityEngine;
-using GameFramework.Data;
-using GameFramework.DataTable;
-using UnityGameFramework.Runtime;
-
+﻿
 namespace Flower.Data
 {
     public class EnemyData
@@ -12,125 +6,35 @@ namespace Flower.Data
         private DREnemy dREnemy;
         private ProjectileData projectileData;
 
-        public int Id
-        {
-            get
-            {
-                return dREnemy.Id;
-            }
-        }
+        public int Id => dREnemy.Id;
 
-        public string NameId
-        {
-            get
-            {
-                return GameEntry.Localization.GetString(dREnemy.NameId);
-            }
-        }
+        public string NameId => GameEntry.Localization.GetString(dREnemy.NameId);
 
-        public int EntityId
-        {
-            get
-            {
-                return dREnemy.EntityId;
-            }
-        }
+        public int EntityId => dREnemy.EntityId;
 
-        public string Type
-        {
-            get
-            {
-                return dREnemy.Type;
-            }
-        }
+        public string Type => dREnemy.Type;
 
-        public float MaxHP
-        {
-            get
-            {
-                return dREnemy.MaxHP;
-            }
-        }
+        public float MaxHP => dREnemy.MaxHP;
 
-        public int Damage
-        {
-            get
-            {
-                return dREnemy.Damage;
-            }
-        }
+        public int Damage => dREnemy.Damage;
 
-        public int ProjectileEntityId
-        {
-            get
-            {
-                return dREnemy.ProjectileEntityId;
-            }
-        }
+        public int ProjectileEntityId => dREnemy.ProjectileEntityId;
 
-        public string ProjectileType
-        {
-            get
-            {
-                return dREnemy.ProjectileType;
-            }
-        }
+        public string ProjectileType => dREnemy.ProjectileType;
 
-        public ProjectileData ProjectileData
-        {
-            get
-            {
-                return projectileData;
-            }
-        }
+        public ProjectileData ProjectileData => projectileData;
 
-        public int ProjectileDataId
-        {
-            get
-            {
-                return dREnemy.ProjectileData;
-            }
-        }
+        public int ProjectileDataId => dREnemy.ProjectileData;
 
-        public float FireRate
-        {
-            get
-            {
-                return dREnemy.FireRate;
-            }
-        }
+        public float FireRate => dREnemy.FireRate;
 
-        public float Range
-        {
-            get
-            {
-                return dREnemy.Range;
-            }
-        }
+        public float Range => dREnemy.Range;
 
-        public bool IsMultiAttack
-        {
-            get
-            {
-                return dREnemy.IsMultiAttack;
-            }
-        }
+        public bool IsMultiAttack => dREnemy.IsMultiAttack;
 
-        public float AddEnergy
-        {
-            get
-            {
-                return dREnemy.AddEnergy;
-            }
-        }
+        public float AddEnergy => dREnemy.AddEnergy;
 
-        public float Speed
-        {
-            get
-            {
-                return dREnemy.Speed;
-            }
-        }
+        public float Speed => dREnemy.Speed;
 
         public EnemyData(DREnemy dREnemy, ProjectileData projectileData)
         {
