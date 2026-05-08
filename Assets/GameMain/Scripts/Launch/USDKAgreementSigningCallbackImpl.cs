@@ -20,9 +20,10 @@ namespace Flower
     public class USDKAgreementSigningCallbackImpl : GPCAgreementSigningCallbackV2
     {
         private readonly Action<GPCAgreementSigningStatus, List<string>, List<string>> onShow;
-        private readonly Action onContinue;
+        private readonly Action<GPCError, GPCAgreementSigningStatus, List<string>, List<string>> onContinue;
 
-        public USDKAgreementSigningCallbackImpl(Action<GPCAgreementSigningStatus, List<string>, List<string>> onShow, Action onContinue)
+        public USDKAgreementSigningCallbackImpl(Action<GPCAgreementSigningStatus, List<string>, List<string>> onShow, 
+            Action<GPCError, GPCAgreementSigningStatus, List<string>, List<string>> onContinue)
         {
             this.onShow = onShow;
             this.onContinue = onContinue;
@@ -35,12 +36,12 @@ namespace Flower
 
         public void OnSigningFinished(GPCError error, GPCAgreementSigningStatus status, List<string> agree, List<string> disagree)
         {
-            onContinue?.Invoke();
+            onContinue?.Invoke(error, status, agree, disagree);
         }
 
         public void OnSignedInThePast(GPCError error, GPCAgreementSigningStatus status, List<string> agree, List<string> disagree)
         {
-            onContinue?.Invoke();
+            onContinue?.Invoke(error, status, agree, disagree);
         }
     }
 }

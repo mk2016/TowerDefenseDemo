@@ -70,7 +70,7 @@ namespace Flower
             });
 
             // 会话错误监听：登录过期、账号封禁时触发
-            KungfuInstance.Get().SetSessionErrorListener(new USDKSessionErrorListenerImpl());
+            KungfuInstance.Get().SetSessionErrorListener(new USDKSessionErrorUIListenerImpl());
 
             // Step 2: 初始化 Kungfu + UI
             InitializeSDKAndUI();
@@ -123,7 +123,7 @@ namespace Flower
                              /* 接入 PeapodSDK 时在此处理广告授权 */
                         },
                         // 协议完成（签署完成 或 之前已签署）→ 加载 AppConf
-                        () => LoadAppConf()
+                        (err, status, agree, disagree) => LoadAppConf()
                     ));
             }, null);
         }

@@ -13,7 +13,7 @@ namespace Flower
     /// 会话错误监听：登录过期、账号被封禁时触发。
     /// 使用 UI 组件接入方式（GPCGlobalSessionErrorUIListener）。
     /// </summary>
-    public class USDKSessionErrorListenerImpl : GPCGlobalSessionErrorUIListener
+    public class USDKSessionErrorUIListenerImpl : GPCGlobalSessionErrorUIListener
     {
         /// <summary>
         /// 会话失效（登录过期）。
