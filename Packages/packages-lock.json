@@ -72,6 +72,34 @@
       "dependencies": {},
       "url": "http://10.0.3.127:4873"
     },
+    "com.gpc.sdk.module.zfbrowser": {
+      "version": "0.1.0",
+      "depth": 0,
+      "source": "registry",
+      "dependencies": {},
+      "url": "http://10.0.3.127:4873"
+    },
+    "com.gpc.sdk.module.zfbrowser.m64": {
+      "version": "0.1.0",
+      "depth": 0,
+      "source": "registry",
+      "dependencies": {},
+      "url": "http://10.0.3.127:4873"
+    },
+    "com.gpc.sdk.module.zfbrowser.ma64": {
+      "version": "0.1.0",
+      "depth": 0,
+      "source": "registry",
+      "dependencies": {},
+      "url": "http://10.0.3.127:4873"
+    },
+    "com.gpc.sdk.module.zfbrowser.w64": {
+      "version": "0.1.0",
+      "depth": 0,
+      "source": "registry",
+      "dependencies": {},
+      "url": "http://10.0.3.127:4873"
+    },
     "com.gpc.sdk.resource.i18n.slategrey": {
       "version": "0.21.0-su.20",
       "depth": 0,

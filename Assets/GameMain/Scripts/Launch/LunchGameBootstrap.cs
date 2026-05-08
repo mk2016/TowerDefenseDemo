@@ -1,17 +1,17 @@
 using GPC.Base.Foundation.UI.Framework;
 using GPC.Core.Configuration;
-using GPC.Core.Error;
-using GPC.Framework;
-using GPC.Framework.VO;
 using GPC.Modules.Account.Delegate;
 using GPC.Modules.Account.VO;
-using GPC.Modules.AgreementSigning.VO;
-using GPC.Modules.AppConf.VO;
 using GPC.Modules.ClientPerformanceDiagnosis;
 using GPC.Modules.Operations;
 using GPC.Modules.RemoteNotification;
 using GPC.Modules.UIModule.VO;
 using GPC.Modules.WebView;
+using GPC.Modules.WebView.WebViewFactory;
+using GPC.Modules.UniWebView.WebViewFactory;
+#if UNITY_EDITOR_WIN || UNITY_STANDALONE_WIN || UNITY_EDITOR_OSX
+using GPC.Modules.ZFBrowser.WebViewFactory;
+#endif
 using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
@@ -100,6 +100,13 @@ namespace Flower
                 );
                 KungfuInstance.Get().PrepareBravoUIModuleFromResource(resourceProvider, "", uiRoot);
 
+                // WebView factory 注册：移动端用 UniWebView，Windows/Editor 用 ZFBrowser
+#if (UNITY_ANDROID || UNITY_IOS) && !UNITY_EDITOR
+                GPCWebViewFactory.SetWebViewFactory(new UniWebViewFactoryImpl());
+#else
+                GPCWebViewFactory.SetWebViewFactory(new ZFBrowserWebViewFactoryImpl());
+#endif
+
                 GPCClientPerformanceDiagnosisKit.GetPreparedClientPerformanceDiagnosis().GameLaunchDiagnosis().Start();
 
                 CheckAgreements();
@@ -162,7 +169,7 @@ namespace Flower
             var profilesProvider = new GPCLoginTypeProfilesProvider();
             profilesProvider.Add(GPCLoginType.GPCAccount, new GPCAccountProfileDelegateImpl());
             profilesProvider.Add(GPCLoginType.Guest, new GPCDeviceAccountProfileDelegateImpl());
-            KungfuInstance.Get().PrepareBravoAccountUI(profilesProvider, preparedAccountUI =>
+            KungfuInstance.Get().PrepareBravoAccountUI(profilesProvider, error =>
             {
                 var accountUI = KungfuInstance.Get().GetPreparedAccountUI();
                 accountUI.SetDidSetupUIListener(new USDKAccountDidSetupUIListenerImpl());

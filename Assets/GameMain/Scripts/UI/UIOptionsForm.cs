@@ -1,6 +1,9 @@
 ﻿using System.Collections;
 using System.Collections.Generic;
 using GPC.Framework;
+using GPC.Modules.AgreementSigning.VO;
+using GPC.Modules.WebView;
+using GPC.Modules.WebView.GameWebView;
 using UnityEngine;
 using UnityEngine.UI;
 using UnityGameFramework.Runtime;
@@ -31,6 +34,7 @@ namespace Flower
         public Button cancelButton;
         public Button accountButton;
         public Button agreementButton;
+        public Button privacyPolicyButton;
 
         private Language currentLanguage;
         private Language selectLanguage;
@@ -54,6 +58,7 @@ namespace Flower
             cancelButton.onClick.AddListener(OnCancelButtonClick);
             accountButton.onClick.AddListener(OnAccountButtonClick);
             agreementButton.onClick.AddListener(OnAgreementButtonClick);
+            privacyPolicyButton.onClick.AddListener(OnPrivacyPolicyButtonClick);
         }
 
         protected override void OnOpen(object userData)
@@ -158,6 +163,20 @@ namespace Flower
                     }
                 )
             );
+        }
+
+        private void OnPrivacyPolicyButtonClick()
+        {
+            var agreement = KungfuInstance.Get().GetPreparedAgreementSigningUIV2().RestoreAgreement(GPCAgreementType.PrivacyPolicy);
+
+            if (agreement == null || string.IsNullOrEmpty(agreement.URL))
+                return;
+
+            var webView = GPCWebViewKit.GetPreparedWebViewModule().CreateWebView(null, GPCWebViewNavigationBarStyle.Top);
+            webView.ShowBackButton = true;
+            webView.ShowCloseButton = true;
+            webView.ShowNavigationBar = true;
+            webView.LoadUrl(agreement.URL);
         }
 
         private void CancelLanguageChange()
