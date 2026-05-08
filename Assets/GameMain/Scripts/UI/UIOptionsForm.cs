@@ -30,6 +30,7 @@ namespace Flower
         public Button confirmButton;
         public Button cancelButton;
         public Button accountButton;
+        public Button agreementButton;
 
         private Language currentLanguage;
         private Language selectLanguage;
@@ -52,6 +53,7 @@ namespace Flower
             confirmButton.onClick.AddListener(OnConfirmButtonClick);
             cancelButton.onClick.AddListener(OnCancelButtonClick);
             accountButton.onClick.AddListener(OnAccountButtonClick);
+            agreementButton.onClick.AddListener(OnAgreementButtonClick);
         }
 
         protected override void OnOpen(object userData)
@@ -71,6 +73,18 @@ namespace Flower
             }
 
             tipsGO.SetActive(false);
+
+            // 协议按钮：从 SDK 获取多语言文案；文案为空时隐藏按钮
+            var agreementText = KungfuInstance.Get().GetPreparedAgreementSigningUIV2().GetAgreementsEntranceInSettingButtonText();
+            if (string.IsNullOrEmpty(agreementText))
+            {
+                agreementButton.gameObject.SetActive(false);
+            }
+            else
+            {
+                agreementButton.gameObject.SetActive(true);
+                agreementButton.GetComponentInChildren<Text>().text = agreementText;
+            }
         }
 
         protected override void OnClose(bool isShutdown, object userData)
@@ -128,6 +142,22 @@ namespace Flower
         private void OnAccountButtonClick()
         {
             KungfuInstance.Get().GetPreparedAccountUI().ShowProfileManagementPanel();
+        }
+
+        private void OnAgreementButtonClick()
+        {
+            KungfuInstance.Get().GetPreparedAgreementSigningUIV2().ShowAssignedAgreements(
+                new USDKShowAssignedAgreementsCallbackImpl(
+                    inSetting =>
+                    {
+                        // 协议列表面板展示时触发
+                    },
+                    (error, inSetting, agree, disagree) =>
+                    {
+                        // 玩家在面板内重新签署完成（如欧盟协议更新），可在此处理业务逻辑
+                    }
+                )
+            );
         }
 
         private void CancelLanguageChange()
