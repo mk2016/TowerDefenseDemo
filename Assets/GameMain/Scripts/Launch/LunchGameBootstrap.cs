@@ -173,8 +173,9 @@ namespace Flower
             {
                 var accountUI = KungfuInstance.Get().GetPreparedAccountUI();
                 accountUI.SetDidSetupUIListener(new USDKAccountDidSetupUIListenerImpl());
-                accountUI.SetAccountManagerUIListener(new USDKAccountManagerUIListenerImpl());
-                accountUI.SetAccountOptionalListener(new USDKAccountManagerUIListenerImpl());
+                var accountManagerUIlistener = new USDKAccountManagerUIListenerImpl();
+                accountUI.SetAccountManagerUIListener(accountManagerUIlistener);
+                accountUI.SetAccountOptionalListener(accountManagerUIlistener);
             });
 
             KungfuInstance.Get().QuickLogin(new USDKQuickLoginListenerUIImpl(

@@ -4,6 +4,7 @@ using GPC.Modules.Account.Guideline.LoginScene;
 using GPC.Modules.Account.UI.Delegate;
 using GPC.Modules.Account.VO;
 using GPC.Modules.RealNameVerification.VO;
+using UnityGameFramework.Runtime;
 
 namespace Flower
 {
@@ -21,7 +22,8 @@ namespace Flower
         /// </summary>
         public void OnLoggedIn(GPCSession session, ScenarioOnLogin scenarioOnLogin)
         {
-            // TODO: 登录成功后重载游戏主场景
+            // 账号切换/重新登录成功：通过 GameFramework 重启，确保 GF 组件正确销毁后重新初始化
+            UnityGameFramework.Runtime.GameEntry.Shutdown(ShutdownType.Restart);
         }
 
         /// <summary>
