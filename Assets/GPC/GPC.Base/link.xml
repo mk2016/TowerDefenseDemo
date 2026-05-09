@@ -1,0 +1,6 @@
+<linker>
+    <assembly fullname="AWSSDK.Core" preserve="all"/>
+    <assembly fullname="AWSSDK.Kinesis" preserve="all"/>
+    <assembly fullname="Microsoft.Bcl.AsyncInterfaces" preserve="all"/>
+    <assembly fullname="System.Threading.Tasks.Extensions" preserve="all"/>
+</linker>

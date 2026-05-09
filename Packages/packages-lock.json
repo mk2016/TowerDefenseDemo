@@ -1,5 +1,135 @@
 {
   "dependencies": {
+    "com.gpc.sdk.base": {
+      "version": "0.21.0-su.20",
+      "depth": 0,
+      "source": "registry",
+      "dependencies": {
+        "com.gpc.sdk.bridge": "0.7.0",
+        "com.gpc.sdk.fork.icsharpcode.sharpziplib": "0.1.0"
+      },
+      "url": "http://10.0.3.127:4873"
+    },
+    "com.gpc.sdk.bridge": {
+      "version": "0.7.0",
+      "depth": 0,
+      "source": "registry",
+      "dependencies": {},
+      "url": "http://10.0.3.127:4873"
+    },
+    "com.gpc.sdk.diting": {
+      "version": "0.21.0-su.20",
+      "depth": 0,
+      "source": "registry",
+      "dependencies": {},
+      "url": "http://10.0.3.127:4873"
+    },
+    "com.gpc.sdk.fork.icsharpcode.sharpziplib": {
+      "version": "0.1.0",
+      "depth": 1,
+      "source": "registry",
+      "dependencies": {},
+      "url": "http://10.0.3.127:4873"
+    },
+    "com.gpc.sdk.module.cpd": {
+      "version": "0.2.2",
+      "depth": 0,
+      "source": "registry",
+      "dependencies": {
+        "com.gpc.sdk.bridge": "0.3.0"
+      },
+      "url": "http://10.0.3.127:4873"
+    },
+    "com.gpc.sdk.module.operations": {
+      "version": "0.4.0",
+      "depth": 0,
+      "source": "registry",
+      "dependencies": {
+        "com.gpc.sdk.bridge": "0.4.0"
+      },
+      "url": "http://10.0.3.127:4873"
+    },
+    "com.gpc.sdk.module.push": {
+      "version": "0.3.0",
+      "depth": 0,
+      "source": "registry",
+      "dependencies": {
+        "com.gpc.sdk.bridge": "0.6.2"
+      },
+      "url": "http://10.0.3.127:4873"
+    },
+    "com.gpc.sdk.module.uniwebview": {
+      "version": "0.1.0",
+      "depth": 0,
+      "source": "registry",
+      "dependencies": {},
+      "url": "http://10.0.3.127:4873"
+    },
+    "com.gpc.sdk.module.webview": {
+      "version": "0.1.0",
+      "depth": 0,
+      "source": "registry",
+      "dependencies": {},
+      "url": "http://10.0.3.127:4873"
+    },
+    "com.gpc.sdk.resource.i18n.slategrey": {
+      "version": "0.21.0-su.20",
+      "depth": 0,
+      "source": "registry",
+      "dependencies": {},
+      "url": "http://10.0.3.127:4873"
+    },
+    "com.gpc.sdk.resource.theme.slategrey": {
+      "version": "0.21.0-su.20",
+      "depth": 0,
+      "source": "registry",
+      "dependencies": {
+        "com.gpc.sdk.resource.i18n.slategrey": "0.21.0-su.20"
+      },
+      "url": "http://10.0.3.127:4873"
+    },
+    "com.thirdparty.icsharpcode.sharpziplib": {
+      "version": "0.2.0",
+      "depth": 0,
+      "source": "registry",
+      "dependencies": {},
+      "url": "http://10.0.3.127:4873"
+    },
+    "com.thirdparty.microsoft.bcl.async-interfaces": {
+      "version": "0.1.0",
+      "depth": 0,
+      "source": "registry",
+      "dependencies": {},
+      "url": "http://10.0.3.127:4873"
+    },
+    "com.thirdparty.newtonsoft-json": {
+      "version": "0.2.0",
+      "depth": 0,
+      "source": "registry",
+      "dependencies": {},
+      "url": "http://10.0.3.127:4873"
+    },
+    "com.thirdparty.notch-solution": {
+      "version": "0.2.0",
+      "depth": 0,
+      "source": "registry",
+      "dependencies": {},
+      "url": "http://10.0.3.127:4873"
+    },
+    "com.thirdparty.system.runtime.compilerservices.unsafe": {
+      "version": "0.1.0",
+      "depth": 0,
+      "source": "registry",
+      "dependencies": {},
+      "url": "http://10.0.3.127:4873"
+    },
+    "com.thirdparty.system.threading.tasks.extensions": {
+      "version": "0.1.0",
+      "depth": 0,
+      "source": "registry",
+      "dependencies": {},
+      "url": "http://10.0.3.127:4873"
+    },
     "com.unity.2d.sprite": {
       "version": "1.0.0",
       "depth": 0,
@@ -84,22 +214,9 @@
     },
     "com.unity.nuget.newtonsoft-json": {
       "version": "3.2.1",
-      "depth": 2,
+      "depth": 3,
       "source": "registry",
       "dependencies": {},
-      "url": "https://packages.unity.cn"
-    },
-    "com.unity.purchasing": {
-      "version": "4.11.0",
-      "depth": 0,
-      "source": "registry",
-      "dependencies": {
-        "com.unity.ugui": "1.0.0",
-        "com.unity.modules.unitywebrequest": "1.0.0",
-        "com.unity.modules.jsonserialize": "1.0.0",
-        "com.unity.modules.androidjni": "1.0.0",
-        "com.unity.services.core": "1.8.2"
-      },
       "url": "https://packages.unity.cn"
     },
     "com.unity.services.analytics": {
@@ -115,7 +232,7 @@
     },
     "com.unity.services.core": {
       "version": "1.14.0",
-      "depth": 1,
+      "depth": 2,
       "source": "registry",
       "dependencies": {
         "com.unity.modules.androidjni": "1.0.0",

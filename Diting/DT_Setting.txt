@@ -1,0 +1,11 @@
+{
+  "androidBuild": true,
+  "iOSBuild": true,
+  "consoleLog": true,
+  "fileLog": false,
+  "errorThrowException": false,
+  "supportModifyProject": false,
+  "updateFromTest": false,
+  "androidChannelIndex": 0,
+  "iOSChannelIndex": 0
+}
