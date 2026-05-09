@@ -169,6 +169,14 @@ namespace Flower
             var profilesProvider = new GPCLoginTypeProfilesProvider();
             profilesProvider.Add(GPCLoginType.GPCAccount, new GPCAccountProfileDelegateImpl());
             profilesProvider.Add(GPCLoginType.Guest, new GPCDeviceAccountProfileDelegateImpl());
+#if (UNITY_ANDROID || UNITY_IOS) && !UNITY_EDITOR
+            profilesProvider.Add(GPCLoginType.GooglePlus, new GPCGoogleAccountProfileMobileImpl());
+#else
+            profilesProvider.Add(GPCLoginType.GooglePlus, new GPCGoogleAccountProfileWindowsImpl(
+                "YOUR_GOOGLE_CLIENT_ID.apps.googleusercontent.com",
+                "YOUR_GOOGLE_CLIENT_SECRET"
+            ));
+#endif
             KungfuInstance.Get().PrepareBravoAccountUI(profilesProvider, error =>
             {
                 var accountUI = KungfuInstance.Get().GetPreparedAccountUI();
