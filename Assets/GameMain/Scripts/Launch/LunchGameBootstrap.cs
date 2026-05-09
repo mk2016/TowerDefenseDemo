@@ -42,6 +42,10 @@ namespace Flower
         private void Start()
         {
             SetProgress(0f, "初始化 SDK...");
+#if (UNITY_ANDROID || UNITY_IOS) && !UNITY_EDITOR
+            // Facebook SDK 需要提前初始化（异步），在其他模块初始化前调用
+            GPCFacebookLoginUtils.Init();
+#endif
             InitUSdk();
         }
 
@@ -171,12 +175,19 @@ namespace Flower
             profilesProvider.Add(GPCLoginType.Guest, new GPCDeviceAccountProfileDelegateImpl());
 #if (UNITY_ANDROID || UNITY_IOS) && !UNITY_EDITOR
             profilesProvider.Add(GPCLoginType.GooglePlus, new GPCGoogleAccountProfileMobileImpl());
+            profilesProvider.Add(GPCLoginType.Facebook, new GPCFacebookAccountProfileMobileImpl());
+
 #else
             profilesProvider.Add(GPCLoginType.GooglePlus, new GPCGoogleAccountProfileWindowsImpl(
                 "YOUR_GOOGLE_CLIENT_ID.apps.googleusercontent.com",
                 "YOUR_GOOGLE_CLIENT_SECRET"
             ));
+            profilesProvider.Add(GPCLoginType.Facebook, new GPCFacebookAccountProfileWindowsImpl(
+                "YOUR_FACEBOOK_APP_ID",
+                "YOUR_FACEBOOK_REDIRECT_URI"
+            ));
 #endif
+
             KungfuInstance.Get().PrepareBravoAccountUI(profilesProvider, error =>
             {
                 var accountUI = KungfuInstance.Get().GetPreparedAccountUI();
