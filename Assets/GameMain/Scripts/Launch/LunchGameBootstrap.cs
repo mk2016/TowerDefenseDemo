@@ -1,6 +1,9 @@
 using GPC.Base.Foundation.UI.Framework;
 using GPC.Core.Configuration;
+using GPC.Core.Error;
+using GPC.Framework.Listener;
 using GPC.Modules.Account.Delegate;
+using GPC.Modules.Account.GooglePGS.Process;
 using GPC.Modules.Account.VO;
 using GPC.Modules.ClientPerformanceDiagnosis;
 using GPC.Modules.Operations;
@@ -27,7 +30,7 @@ namespace Flower
     ///   → InitializeSDKAndUI → AgreementSigningCheck
     ///   → LoadAppConf → QuickLogin → Startup → 进入 GameStart
     /// </summary>
-    public class LunchGameBootstrap : MonoBehaviour
+    public class LunchGameBootstrap : MonoBehaviour, GPCResumeGooglePGSResultListener
     {
         [SerializeField] private Slider progressSlider;
         [SerializeField] private Text progressText;
@@ -38,6 +41,12 @@ namespace Flower
         /// 可在阿波罗后台查到，通常形如 "40001xxxxxx"。
         /// </summary>
         private const string GameId = "40001902021";
+
+        /// <summary>
+        /// Google PGS Web 客户端 ID，从 Google Play Console → 游戏服务 → 关联的应用 中获取。
+        /// 形如 "1234567890-xxxx.apps.googleusercontent.com"
+        /// </summary>
+        private const string GooglePGSWebClientId = "YOUR_GOOGLE_PGS_WEB_CLIENT_ID";
 
         private void Start()
         {
@@ -56,6 +65,11 @@ namespace Flower
         {
             // 创建配置，传入 GameId 和 GameDelegate 实现
             var provider = new GPCConfigurationProvider(GameId, new USDKGameDelegateImpl());
+#if UNITY_ANDROID && !UNITY_EDITOR
+            // Google PGS：WebClientId 通过 provider 传入，SDK 内部使用
+            provider.GooglePGSWebClientId = GooglePGSWebClientId;
+            provider.EnableQuickLoginWithGooglePGS = true;
+#endif
 
             // 预初始化：向 SDK 注册配置
             KungfuInstance.PreInit(provider);
@@ -176,7 +190,6 @@ namespace Flower
 #if (UNITY_ANDROID || UNITY_IOS) && !UNITY_EDITOR
             profilesProvider.Add(GPCLoginType.GooglePlus, new GPCGoogleAccountProfileMobileImpl());
             profilesProvider.Add(GPCLoginType.Facebook, new GPCFacebookAccountProfileMobileImpl());
-
 #else
             profilesProvider.Add(GPCLoginType.GooglePlus, new GPCGoogleAccountProfileWindowsImpl(
                 "YOUR_GOOGLE_CLIENT_ID.apps.googleusercontent.com",
@@ -186,6 +199,13 @@ namespace Flower
                 "YOUR_FACEBOOK_APP_ID",
                 "YOUR_FACEBOOK_REDIRECT_URI"
             ));
+#endif
+#if UNITY_IOS && !UNITY_EDITOR
+            profilesProvider.Add(GPCLoginType.Apple, new GPCAppleIDAccountProfileDelegateImpl());
+            profilesProvider.Add(GPCLoginType.GameCenter, new GPCGameCenterAccountProfileDelegateImpl());
+#endif
+#if UNITY_ANDROID && !UNITY_EDITOR
+            profilesProvider.Add(GPCLoginType.GooglePGS, new GPCGooglePGSAccountProfileDelegateImpl());
 #endif
 
             KungfuInstance.Get().PrepareBravoAccountUI(profilesProvider, error =>
@@ -242,5 +262,24 @@ namespace Flower
             if (progressText != null) progressText.text = Mathf.FloorToInt(progress * 100f) + "%";
             if (statusText != null) statusText.text = status;
         }
+
+        // ─────────────────────────────────────────────
+        //  Google PGS：App 从后台恢复时续签 PGS 登录
+        // ─────────────────────────────────────────────
+#if UNITY_ANDROID && !UNITY_EDITOR
+        private void OnApplicationPause(bool pauseStatus)
+        {
+            if (!pauseStatus)
+                KungfuInstance.Get().ResumeGooglePGS(this);
+        }
+#endif
+
+        // GPCResumeGooglePGSResultListener 接口实现
+        public void OnResumed() { }
+        public void OnFail(GPCError ex) { }
+        public void OnTipFoFail(GPCError ex, GPCPGSProcess process) { }
+        public void OnUIAction(GPCPGSProcess process) { }
+        public void OnActionBound(string boundUserId, GPCPGSProcess process, GPCPGSProcess skipResumePGSProcess) { }
+        public void OnActionUnbound(GPCPGSProcess process, GPCPGSProcess skipResumePGSProcess) { }
     }
 }
