@@ -1,5 +1,6 @@
 ﻿using System.Collections;
 using System.Collections.Generic;
+using GPC.Framework;
 using UnityEngine;
 using UnityEngine.UI;
 using UnityGameFramework.Runtime;
@@ -24,7 +25,10 @@ namespace Flower
         public ToggleLanguage[] languageToggle;
 
         public Button backButton;
-
+        public Button accountButton;
+        public Button agreementButton;
+        public Button priviteAgreeButton;
+        
         public GameObject tipsGO;
         public Button confirmButton;
         public Button cancelButton;
@@ -37,6 +41,7 @@ namespace Flower
             base.OnInit(userData);
 
             backButton.onClick.AddListener(OnBackButtonClick);
+            accountButton.onClick.AddListener(OnAccountButtonClick);
 
             masterVolumeSlider.onValueChanged.AddListener(OnMasterVolumeSliderChange);
             sFXVolumeSlider.onValueChanged.AddListener(OnSFXVolumeSliderChange);
@@ -79,6 +84,15 @@ namespace Flower
         {
             GameEntry.Sound.PlaySound(EnumSound.ui_sound_back);
             Close();
+        }
+
+        private void OnAccountButtonClick()
+        {
+            var accountUI = Kungfu.ShareInstance.GetPreparedAccountUI();
+            accountUI.SetDidSetupUIListener(new USDKAccountDidSetupUIListenerImpl());
+            accountUI.SetAccountManagerUIListener(new USDKAccountManagerUIListenerImpl());
+            accountUI.SetAccountOptionalListener(new USDKAccountManagerUIListenerImpl());
+            accountUI.ShowProfileManagementPanel();
         }
 
         private void OnMasterVolumeSliderChange(float value)
