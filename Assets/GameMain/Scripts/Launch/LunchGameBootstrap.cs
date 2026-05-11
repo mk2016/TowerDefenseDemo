@@ -8,6 +8,10 @@ using GPC.Modules.Operations;
 using GPC.Modules.RemoteNotification;
 using GPC.Modules.UIModule.VO;
 using GPC.Modules.WebView;
+using GPC.Modules.WebView.WebViewFactory;
+#if !(UNITY_ANDROID || UNITY_IOS) || UNITY_EDITOR
+using GPC.Modules.ZFBrowser.WebViewFactory;
+#endif
 using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.SceneManagement;
@@ -67,6 +71,8 @@ namespace Flower
 
 #if (UNITY_ANDROID || UNITY_IOS) && !UNITY_EDITOR
                 GPCWebViewFactory.SetWebViewFactory(new UniWebViewFactoryImpl());
+#else
+                GPCWebViewFactory.SetWebViewFactory(new ZFBrowserWebViewFactoryImpl());
 #endif
 
                 GPCClientPerformanceDiagnosisKit.GetPreparedClientPerformanceDiagnosis().GameLaunchDiagnosis().Start();
@@ -92,16 +98,13 @@ namespace Flower
         {
             // ⚠️ "server_config" 需与阿波罗后台配置的主配置文件名一致
             SetProgress(0.6f, "下载游戏资源...");
-            var appConfUI = Kungfu.ShareInstance.GetPreparedBravoAppConfUI();
-            appConfUI.ShowGamePanel(
-                "server_config",
-                (conf, time, error) =>
-                {
-                     /* AppConf 加载完毕，可在此处理审核版本特殊逻辑 */
-                },
-                VersionCompare,
-                (conf, time, error) => DoQuickLogin()
-            );
+            Kungfu.ShareInstance.LoadAppConf("server_config", new USDKAppConfListenerImpl(                                                                                                                                   
+                (success, appConf, serverTime) =>                                                                                                                                                                            
+                {                                                                                                                                                                                                          
+                    // TODO: 根据 appConf 数据判断是否处于维护状态，自行实现维护面板展示逻辑                                                                                                                               
+                    DoQuickLogin();                                                                                                                                                                                          
+                }                                                                                                                                                                                                            
+            ));    
         }
 
         private void DoQuickLogin()
