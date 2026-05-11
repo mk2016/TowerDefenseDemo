@@ -1,3 +1,13 @@
+using GPC.Base.Foundation.UI.Framework;
+using GPC.Core.Configuration;
+using GPC.Framework;
+using GPC.Modules.Account.Delegate;
+using GPC.Modules.Account.VO;
+using GPC.Modules.ClientPerformanceDiagnosis;
+using GPC.Modules.Operations;
+using GPC.Modules.RemoteNotification;
+using GPC.Modules.UIModule.VO;
+using GPC.Modules.WebView;
 using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.SceneManagement;
@@ -10,40 +20,123 @@ namespace Flower
         [SerializeField] private Text progressText;
         [SerializeField] private Text statusText;
 
-        private const float TotalDuration = 5f;
-        private float elapsed = 0f;
-        private bool finished = false;
+        // ⚠️ 替换为实际 Game ID（在阿波罗后台查询）
+        private const string GameId = "41000102021";
 
-        private readonly string[] statusMessages = new string[]
+        private void Start()
         {
-            "初始化游戏...",
-            "加载配置文件...",
-            "检查资源更新...",
-            "下载游戏资源...",
-            "加载完成！"
-        };
+            StartCoroutine(LoadUSDKUISceneThenInitialize());
+        }
 
-        private void Update()
+        private System.Collections.IEnumerator LoadUSDKUISceneThenInitialize()
         {
-            if (finished) return;
+            SetProgress(0f, "初始化游戏...");
+            yield return SceneManager.LoadSceneAsync("USDKUI", LoadSceneMode.Additive);
+            InitUSdk();
+        }
 
-            elapsed += Time.deltaTime;
-            var progress = Mathf.Clamp01(elapsed / TotalDuration);
+        private void InitUSdk()
+        {
+            // Step 1: PreInit
+            var provider = new GPCConfigurationProvider(GameId, new USDKGameDelegateImpl());
+            provider.FamilyConfigName = "conf-ocean.toml.txt";
+            Kungfu.ShareInstance.Init(provider);
 
-            progressSlider.value = progress;
-            progressText.text = Mathf.FloorToInt(progress * 100f) + "%";
-
-            var msgIndex = Mathf.Min(
-                Mathf.FloorToInt(progress * statusMessages.Length),
-                statusMessages.Length - 1
-            );
-            statusText.text = statusMessages[msgIndex];
-
-            if (progress >= 1f)
+            // Step 2: 子模块初始化回调
+            Kungfu.ShareInstance.InitializeSubModuleDelegate(() =>
             {
-                finished = true;
-                SceneManager.LoadScene("GameStart");
-            }
+                GPCClientPerformanceDiagnosisKit.PrepareClientPerformanceDiagnosis(null);
+                GPCPushNotificationKit.Prepare();
+                GPCOperationsKit.Prepare();
+                GPCWebViewKit.Prepare(delegate { });
+            });
+
+            // Step 3: 会话错误监听
+            Kungfu.ShareInstance.SetSessionErrorListener(new USDKSessionErrorListenerImpl());
+
+            // Step 4: Initialize + UI
+            SetProgress(0.2f, "加载配置文件...");
+            Kungfu.ShareInstance.Initialize(error =>
+            {
+                var uiRoot = USDKUIScene.Instance.UICanvas.gameObject;
+                var resourceProvider = new GPCDefaultThemeProviderFromResource(
+                    GPCThemeStyle.SlateGrey,
+                    false  // 横屏 false，竖屏 true
+                );
+                Kungfu.ShareInstance.PrepareBravoUIModuleFromResource(resourceProvider, "", uiRoot);
+
+                GPCClientPerformanceDiagnosisKit
+                    .GetPreparedClientPerformanceDiagnosis()
+                    .GameLaunchDiagnosis().Start();
+
+                SetProgress(0.4f, "检查资源更新...");
+                CheckAgreements();
+            });
+        }
+
+        private void CheckAgreements()
+        {
+            Kungfu.ShareInstance.PrepareBravoAgreementSigningUIV2(error =>
+            {
+                Kungfu.ShareInstance
+                    .GetPreparedAgreementSigningUIV2()
+                    .CheckAgreementsPendingSigning(null, new USDKAgreementSigningCallbackImpl(
+                        (status, agree, disagree) => { /* 接入 PeapodSDK 时在此处理广告授权 */ },
+                        () => LoadAppConf()
+                    ));
+            }, null);
+        }
+
+        private void LoadAppConf()
+        {
+            // ⚠️ "server_config" 需与阿波罗后台配置的主配置文件名一致
+            SetProgress(0.6f, "下载游戏资源...");
+            var appConfUI = Kungfu.ShareInstance.GetPreparedBravoAppConfUI();
+            appConfUI.ShowGamePanel(
+                "server_config",
+                (conf, time, error) => { /* AppConf 加载完毕，可在此处理审核版本特殊逻辑 */ },
+                VersionCompare,
+                (conf, time, error) => DoQuickLogin()
+            );
+        }
+
+        private void DoQuickLogin()
+        {
+            SetProgress(0.8f, "自动登录...");
+
+            var profilesProvider = new GPCLoginTypeProfilesProvider();
+            profilesProvider.Add(GPCLoginType.GPCAccount, new GPCAccountProfileDelegateImpl());
+            profilesProvider.Add(GPCLoginType.Guest, new GPCDeviceAccountProfileDelegateImpl());
+#if UNITY_IOS && !UNITY_EDITOR
+            profilesProvider.Add(GPCLoginType.Apple, new GPCAppleIDAccountProfileDelegateImpl());
+#endif
+            Kungfu.ShareInstance.PrepareBravoAccountUI(profilesProvider, null);
+
+            Kungfu.ShareInstance.QuickLogin(new USDKQuickLoginListenerUIImpl(
+                session =>
+                {
+                    SetProgress(1f, "加载完成！");
+                    Kungfu.ShareInstance.Startup();
+                    GPCClientPerformanceDiagnosisKit
+                        .GetPreparedClientPerformanceDiagnosis()
+                        .GameLaunchDiagnosis().End();
+                    SceneManager.LoadScene("GameStart");
+                },
+                error => { /* 登录失败由 SDK UI 弹窗处理 */ }
+            ));
+        }
+
+        private bool VersionCompare(string appConfVersion)
+        {
+            return string.Compare(Application.version, appConfVersion,
+                System.StringComparison.Ordinal) < 0;
+        }
+
+        private void SetProgress(float value, string status)
+        {
+            if (progressSlider != null) progressSlider.value = value;
+            if (progressText != null) progressText.text = Mathf.FloorToInt(value * 100f) + "%";
+            if (statusText != null) statusText.text = status;
         }
     }
 }
