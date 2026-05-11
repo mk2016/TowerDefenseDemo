@@ -1,6 +1,9 @@
 ﻿using System.Collections;
 using System.Collections.Generic;
 using GPC.Framework;
+using GPC.Modules.AgreementSigning.VO;
+using GPC.Modules.WebView;
+using GPC.Modules.WebView.GameWebView;
 using UnityEngine;
 using UnityEngine.UI;
 using UnityGameFramework.Runtime;
@@ -42,6 +45,8 @@ namespace Flower
 
             backButton.onClick.AddListener(OnBackButtonClick);
             accountButton.onClick.AddListener(OnAccountButtonClick);
+            agreementButton.onClick.AddListener(OnAgreementButtonClick);
+            priviteAgreeButton.onClick.AddListener(OnPrivacyPolicyButtonClick);
 
             masterVolumeSlider.onValueChanged.AddListener(OnMasterVolumeSliderChange);
             sFXVolumeSlider.onValueChanged.AddListener(OnSFXVolumeSliderChange);
@@ -73,6 +78,20 @@ namespace Flower
             }
 
             tipsGO.SetActive(false);
+
+            // 协议按钮文案由 SDK 控制，文案为空时隐藏按钮
+            var agreementText = Kungfu.ShareInstance
+                .GetPreparedAgreementSigningUIV2()
+                .GetAgreementsEntranceInSettingButtonText();
+            if (string.IsNullOrEmpty(agreementText))
+            {
+                agreementButton.gameObject.SetActive(false);
+            }
+            else
+            {
+                agreementButton.gameObject.SetActive(true);
+                agreementButton.GetComponentInChildren<Text>().text = agreementText;
+            }
         }
 
         protected override void OnClose(bool isShutdown, object userData)
@@ -88,11 +107,34 @@ namespace Flower
 
         private void OnAccountButtonClick()
         {
-            var accountUI = Kungfu.ShareInstance.GetPreparedAccountUI();
-            accountUI.SetDidSetupUIListener(new USDKAccountDidSetupUIListenerImpl());
-            accountUI.SetAccountManagerUIListener(new USDKAccountManagerUIListenerImpl());
-            accountUI.SetAccountOptionalListener(new USDKAccountManagerUIListenerImpl());
-            accountUI.ShowProfileManagementPanel();
+            Kungfu.ShareInstance.GetPreparedAccountUI().ShowProfileManagementPanel();
+        }
+
+        private void OnAgreementButtonClick()
+        {
+            Kungfu.ShareInstance.GetPreparedAgreementSigningUIV2().ShowAssignedAgreements(
+                new USDKShowAssignedAgreementsCallbackImpl(
+                    inSetting => { },
+                    (error, inSetting, agree, disagree) => { }
+                )
+            );
+        }
+
+        private void OnPrivacyPolicyButtonClick()
+        {
+            var agreement = Kungfu.ShareInstance
+                .GetPreparedAgreementSigningUIV2()
+                .RestoreAgreement(GPCAgreementType.PrivacyPolicy);
+
+            if (agreement == null || string.IsNullOrEmpty(agreement.URL))
+                return;
+
+            var webView = GPCWebViewKit.GetPreparedWebViewModule()
+                .CreateWebView(null, GPCWebViewNavigationBarStyle.Top);
+            webView.ShowBackButton = true;
+            webView.ShowCloseButton = true;
+            webView.ShowNavigationBar = true;
+            webView.LoadUrl(agreement.URL);
         }
 
         private void OnMasterVolumeSliderChange(float value)

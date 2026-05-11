@@ -21,7 +21,7 @@ namespace Flower
         [SerializeField] private Text statusText;
 
         // ⚠️ 替换为实际 Game ID（在阿波罗后台查询）
-        private const string GameId = "41000102021";
+        private const string GameId = "40001902021";
 
         private void Start()
         {
@@ -39,7 +39,7 @@ namespace Flower
         {
             // Step 1: PreInit
             var provider = new GPCConfigurationProvider(GameId, new USDKGameDelegateImpl());
-            provider.FamilyConfigName = "conf-ocean.toml.txt";
+
             Kungfu.ShareInstance.Init(provider);
 
             // Step 2: 子模块初始化回调
@@ -65,9 +65,11 @@ namespace Flower
                 );
                 Kungfu.ShareInstance.PrepareBravoUIModuleFromResource(resourceProvider, "", uiRoot);
 
-                GPCClientPerformanceDiagnosisKit
-                    .GetPreparedClientPerformanceDiagnosis()
-                    .GameLaunchDiagnosis().Start();
+#if (UNITY_ANDROID || UNITY_IOS) && !UNITY_EDITOR
+                GPCWebViewFactory.SetWebViewFactory(new UniWebViewFactoryImpl());
+#endif
+
+                GPCClientPerformanceDiagnosisKit.GetPreparedClientPerformanceDiagnosis().GameLaunchDiagnosis().Start();
 
                 SetProgress(0.4f, "检查资源更新...");
                 CheckAgreements();
@@ -78,8 +80,7 @@ namespace Flower
         {
             Kungfu.ShareInstance.PrepareBravoAgreementSigningUIV2(error =>
             {
-                Kungfu.ShareInstance
-                    .GetPreparedAgreementSigningUIV2()
+                Kungfu.ShareInstance.GetPreparedAgreementSigningUIV2()
                     .CheckAgreementsPendingSigning(null, new USDKAgreementSigningCallbackImpl(
                         (status, agree, disagree) => { /* 接入 PeapodSDK 时在此处理广告授权 */ },
                         () => LoadAppConf()
@@ -94,7 +95,10 @@ namespace Flower
             var appConfUI = Kungfu.ShareInstance.GetPreparedBravoAppConfUI();
             appConfUI.ShowGamePanel(
                 "server_config",
-                (conf, time, error) => { /* AppConf 加载完毕，可在此处理审核版本特殊逻辑 */ },
+                (conf, time, error) =>
+                {
+                     /* AppConf 加载完毕，可在此处理审核版本特殊逻辑 */
+                },
                 VersionCompare,
                 (conf, time, error) => DoQuickLogin()
             );
@@ -112,14 +116,17 @@ namespace Flower
 #endif
             Kungfu.ShareInstance.PrepareBravoAccountUI(profilesProvider, null);
 
+            var accountUI = Kungfu.ShareInstance.GetPreparedAccountUI();
+            accountUI.SetDidSetupUIListener(new USDKAccountDidSetupUIListenerImpl());
+            accountUI.SetAccountManagerUIListener(new USDKAccountManagerUIListenerImpl());
+            accountUI.SetAccountOptionalListener(new USDKAccountManagerUIListenerImpl());
+
             Kungfu.ShareInstance.QuickLogin(new USDKQuickLoginListenerUIImpl(
                 session =>
                 {
                     SetProgress(1f, "加载完成！");
                     Kungfu.ShareInstance.Startup();
-                    GPCClientPerformanceDiagnosisKit
-                        .GetPreparedClientPerformanceDiagnosis()
-                        .GameLaunchDiagnosis().End();
+                    GPCClientPerformanceDiagnosisKit.GetPreparedClientPerformanceDiagnosis().GameLaunchDiagnosis().End();
                     SceneManager.LoadScene("GameStart");
                 },
                 error => { /* 登录失败由 SDK UI 弹窗处理 */ }
@@ -128,8 +135,7 @@ namespace Flower
 
         private bool VersionCompare(string appConfVersion)
         {
-            return string.Compare(Application.version, appConfVersion,
-                System.StringComparison.Ordinal) < 0;
+            return string.Compare(Application.version, appConfVersion, System.StringComparison.Ordinal) < 0;
         }
 
         private void SetProgress(float value, string status)
