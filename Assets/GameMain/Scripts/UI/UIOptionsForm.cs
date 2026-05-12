@@ -1,7 +1,8 @@
-﻿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using GPC.Framework;
 using GPC.Modules.AgreementSigning.VO;
+using GPC.Modules.AppRating.UI;
 using GPC.Modules.WebView;
 using GPC.Modules.WebView.GameWebView;
 using UnityEngine;
@@ -30,8 +31,9 @@ namespace Flower
         public Button backButton;
         public Button accountButton;
         public Button agreementButton;
-        public Button priviteAgreeButton;
-        
+        public Button privateAgreeButton;
+        public Button appRatingAgreeButton;
+
         public GameObject tipsGO;
         public Button confirmButton;
         public Button cancelButton;
@@ -46,7 +48,8 @@ namespace Flower
             backButton.onClick.AddListener(OnBackButtonClick);
             accountButton.onClick.AddListener(OnAccountButtonClick);
             agreementButton.onClick.AddListener(OnAgreementButtonClick);
-            priviteAgreeButton.onClick.AddListener(OnPrivacyPolicyButtonClick);
+            privateAgreeButton.onClick.AddListener(OnPrivacyPolicyButtonClick);
+            appRatingAgreeButton.onClick.AddListener(OnAppRatingButtonClick);
 
             masterVolumeSlider.onValueChanged.AddListener(OnMasterVolumeSliderChange);
             sFXVolumeSlider.onValueChanged.AddListener(OnSFXVolumeSliderChange);
@@ -78,6 +81,9 @@ namespace Flower
             }
 
             tipsGO.SetActive(false);
+
+            // 懒加载评分 UI 模块
+            Kungfu.ShareInstance.PrepareBravoAppRatingUI(error => { });
 
             // 协议按钮文案由 SDK 控制，文案为空时隐藏按钮
             var agreementText = Kungfu.ShareInstance
@@ -132,6 +138,16 @@ namespace Flower
             webView.ShowCloseButton = true;
             webView.ShowNavigationBar = true;
             webView.LoadUrl(agreement.URL);
+        }
+
+        private void OnAppRatingButtonClick()
+        {
+            var appRatingUI = Kungfu.ShareInstance.GetPreparedAppRatingUI();
+            appRatingUI.SetAppRatingUiActionDelegate(new USDKAppRatingUIActionDelegateImpl());
+            appRatingUI.RequestReview((error, status) =>
+            {
+                
+            });
         }
 
         private void OnMasterVolumeSliderChange(float value)

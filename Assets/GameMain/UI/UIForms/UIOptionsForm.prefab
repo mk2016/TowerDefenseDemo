@@ -1434,7 +1434,7 @@ GameObject:
   - component: {fileID: 5095797871531691769}
   - component: {fileID: 4893178007952599385}
   m_Layer: 5
-  m_Name: PriviteAgreeButton
+  m_Name: PrivateAgreeButton
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1980,7 +1980,8 @@ MonoBehaviour:
   backButton: {fileID: 6776183601272782004}
   accountButton: {fileID: 2587062736232535173}
   agreementButton: {fileID: 4101397024877884509}
-  priviteAgreeButton: {fileID: 4893178007952599385}
+  privateAgreeButton: {fileID: 4893178007952599385}
+  appRatingAgreeButton: {fileID: 7337170214387762600}
   tipsGO: {fileID: 3790959583307064935}
   confirmButton: {fileID: 2126677660447384832}
   cancelButton: {fileID: 1749563566181394433}
