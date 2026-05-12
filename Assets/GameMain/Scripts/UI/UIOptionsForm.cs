@@ -122,15 +122,12 @@ namespace Flower
 
         private void OnPrivacyPolicyButtonClick()
         {
-            var agreement = Kungfu.ShareInstance
-                .GetPreparedAgreementSigningUIV2()
-                .RestoreAgreement(GPCAgreementType.PrivacyPolicy);
+            var agreement = Kungfu.ShareInstance.GetPreparedAgreementSigningUIV2().RestoreAgreement(GPCAgreementType.PrivacyPolicy);
 
             if (agreement == null || string.IsNullOrEmpty(agreement.URL))
                 return;
 
-            var webView = GPCWebViewKit.GetPreparedWebViewModule()
-                .CreateWebView(null, GPCWebViewNavigationBarStyle.Top);
+            var webView = GPCWebViewKit.GetPreparedWebViewModule().CreateWebView(null, GPCWebViewNavigationBarStyle.Top);
             webView.ShowBackButton = true;
             webView.ShowCloseButton = true;
             webView.ShowNavigationBar = true;
