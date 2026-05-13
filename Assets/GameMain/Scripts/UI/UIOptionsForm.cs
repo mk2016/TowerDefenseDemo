@@ -1,8 +1,8 @@
-using System.Collections;
-using System.Collections.Generic;
 using GPC.Framework;
 using GPC.Modules.AgreementSigning.VO;
-using GPC.Modules.AppRating.UI;
+using GPC.Modules.PlayerRelationship;
+using GPC.Modules.PlayerRelationship.VO;
+using GPC.Modules.Survey;
 using GPC.Modules.WebView;
 using GPC.Modules.WebView.GameWebView;
 using UnityEngine;
@@ -33,6 +33,8 @@ namespace Flower
         public Button agreementButton;
         public Button privateAgreeButton;
         public Button appRatingAgreeButton;
+        public Button surveyButton;
+        public Button relationshipButton;
 
         public GameObject tipsGO;
         public Button confirmButton;
@@ -50,6 +52,8 @@ namespace Flower
             agreementButton.onClick.AddListener(OnAgreementButtonClick);
             privateAgreeButton.onClick.AddListener(OnPrivacyPolicyButtonClick);
             appRatingAgreeButton.onClick.AddListener(OnAppRatingButtonClick);
+            surveyButton.onClick.AddListener(OnSurveyButtonClick);
+            relationshipButton.onClick.AddListener(OnRelationshipButtonClick);
 
             masterVolumeSlider.onValueChanged.AddListener(OnMasterVolumeSliderChange);
             sFXVolumeSlider.onValueChanged.AddListener(OnSFXVolumeSliderChange);
@@ -81,9 +85,6 @@ namespace Flower
             }
 
             tipsGO.SetActive(false);
-
-            // 懒加载评分 UI 模块
-            Kungfu.ShareInstance.PrepareBravoAppRatingUI(error => { });
 
             // 协议按钮文案由 SDK 控制，文案为空时隐藏按钮
             var agreementText = Kungfu.ShareInstance
@@ -142,12 +143,52 @@ namespace Flower
 
         private void OnAppRatingButtonClick()
         {
-            var appRatingUI = Kungfu.ShareInstance.GetPreparedAppRatingUI();
-            appRatingUI.SetAppRatingUiActionDelegate(new USDKAppRatingUIActionDelegateImpl());
-            appRatingUI.RequestReview((error, status) =>
+            Kungfu.ShareInstance.PrepareBravoAppRatingUI(prepareError =>
             {
-                
+                var appRatingUI = Kungfu.ShareInstance.GetPreparedAppRatingUI();
+                appRatingUI.SetAppRatingUiActionDelegate(new USDKAppRatingUIActionDelegateImpl());
+                appRatingUI.RequestReview((error, status) =>
+                {
+                    Debug.Log($"RequestReview callback, error: {error.GetReadableUniqueCode()}, status: {status}");
+                });
             });
+        }
+
+        private void OnSurveyButtonClick()
+        {
+            // surveyKey 由运营通过阿波罗后台提供
+            const string surveyKey = "YOUR_SURVEY_KEY";
+            Kungfu.ShareInstance.GetPreparedSurvey().Show(surveyKey, false, true, result =>
+            {
+                if (result == GPCSurveyResult.Complete)
+                {
+                    // 玩家完成问卷，如有奖励在此发放
+                }
+                else if (result == GPCSurveyResult.NextTime)
+                {
+                    // 玩家选择「下次再说」，再次触发时机由游戏控制
+                }
+                else if (result == GPCSurveyResult.Quit)
+                {
+                    // 玩家中途退出，再次触发时机由游戏控制
+                }
+                else if (result == GPCSurveyResult.Error)
+                {
+                    Debug.LogError("打开问卷失败，获取 SSO token 失败");
+                }
+            });
+        }
+
+        private void OnRelationshipButtonClick()
+        {
+            var panel = PlayerRelationshipCache.Panel;
+            if (panel == null) return;
+
+            Kungfu.ShareInstance.GetPlayerRelationshipUI()
+                .ShowPlayerRelationshipPanel((GPCPlayerRelationshipPanel)panel, () =>
+                {
+                    PlayerRelationshipCache.Panel = null;
+                });
         }
 
         private void OnMasterVolumeSliderChange(float value)

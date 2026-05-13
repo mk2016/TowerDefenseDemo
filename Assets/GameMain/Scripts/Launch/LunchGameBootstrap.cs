@@ -1,4 +1,5 @@
 using GPC.Base.Foundation.UI.Framework;
+using GPC.Core;
 using GPC.Core.Configuration;
 using GPC.Framework;
 using GPC.Modules.Account.Delegate;
@@ -44,6 +45,7 @@ namespace Flower
             // Step 1: PreInit
             var provider = new GPCConfigurationProvider(GameId, new USDKGameDelegateImpl());
 
+            GPCSDKRunningTimeConfig.ENABLE_LOG = true;
             Kungfu.ShareInstance.Init(provider);
 
             // Step 2: 子模块初始化回调
@@ -98,7 +100,7 @@ namespace Flower
         {
             // ⚠️ "server_config" 需与阿波罗后台配置的主配置文件名一致
             SetProgress(0.6f, "下载游戏资源...");
-            Kungfu.ShareInstance.LoadAppConf("server_config", new USDKAppConfListenerImpl(                                                                                                                                   
+            Kungfu.ShareInstance.LoadAppConf("server_config_v3", new USDKAppConfListenerImpl(                                                                                                                                   
                 (success, appConf, serverTime) =>                                                                                                                                                                            
                 {                                                                                                                                                                                                          
                     // TODO: 根据 appConf 数据判断是否处于维护状态，自行实现维护面板展示逻辑                                                                                                                               
