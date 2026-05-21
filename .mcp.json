@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "usdk": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "--registry",
+        "http://10.0.3.127:4873/",
+        "@gpc/usdk-mcp"
+      ],
+      "env": {}
+    }
+  }
+}

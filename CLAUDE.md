@@ -103,7 +103,4 @@ All UI forms inherit from `UGuiForm` (or `UIGuiFormEx`). Open UI via `GameEntry.
 - **New UI form**: Subclass `UGuiForm`, add to `EnumUIForm`, create prefab, register in `DataUI` DataTable.
 - **New event**: Create `XxxEventArgs : GameEventArgs`, implement `IReference`, register `EventId` as a static `int` field.
 - **New data manager**: Subclass `DataBase`, register in `GameEntry.Custom.cs`.
-
-# USDK 接入指南
-
-@/Users/igg.mk/Documents/IGGSDK/claude-usdk/USDK.md
+- 

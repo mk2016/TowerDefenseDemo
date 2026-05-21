@@ -42,6 +42,8 @@ namespace Flower
 
         private void InitUSdk()
         {
+            PeapodSDKHelper.InitPeapodSDK(GameId);
+
             // Step 1: PreInit
             var provider = new GPCConfigurationProvider(GameId, new USDKGameDelegateImpl());
 
@@ -90,7 +92,7 @@ namespace Flower
             {
                 Kungfu.ShareInstance.GetPreparedAgreementSigningUIV2()
                     .CheckAgreementsPendingSigning(null, new USDKAgreementSigningCallbackImpl(
-                        (status, agree, disagree) => { /* 接入 PeapodSDK 时在此处理广告授权 */ },
+                        (status, agree, disagree) => { PeapodSDKHelper.SetGPCUserConsent(status?.UserRegion, agree, disagree); },
                         () => LoadAppConf()
                     ));
             }, null);
@@ -138,7 +140,9 @@ namespace Flower
                 session =>
                 {
                     SetProgress(1f, "加载完成！");
+                    PeapodSDKHelper.SendGeneralEvents(session);
                     Kungfu.ShareInstance.Startup();
+                    PeapodSDKHelper.TrackUninstall();
                     GPCClientPerformanceDiagnosisKit.GetPreparedClientPerformanceDiagnosis().GameLaunchDiagnosis().End();
                     SceneManager.LoadScene("GameStart");
                 },

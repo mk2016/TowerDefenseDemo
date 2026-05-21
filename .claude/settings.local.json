@@ -1,0 +1,6 @@
+{
+  "enabledMcpjsonServers": [
+    "usdk"
+  ],
+  "enableAllProjectMcpServers": true
+}

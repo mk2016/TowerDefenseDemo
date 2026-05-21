@@ -3,7 +3,26 @@
     {
       "name": "GPCSDK",
       "url": "http://10.0.3.127:4873/",
-      "scopes": ["com.thirdparty", "com.gpc"]
+      "scopes": [
+        "com.thirdparty",
+        "com.gpc"
+      ]
+    },
+    {
+      "name": "AppLovin MAX Unity",
+      "url": "https://unity.packages.applovin.com/",
+      "scopes": [
+        "com.applovin.mediation.ads",
+        "com.applovin.mediation.adapters",
+        "com.applovin.mediation.dsp"
+      ]
+    },
+    {
+      "name": "package.openupm.com",
+      "url": "https://package.openupm.com",
+      "scopes": [
+        "com.google.external-dependency-manager"
+      ]
     }
   ],
   "dependencies": {
@@ -13,6 +32,7 @@
     "com.gpc.sdk.module.cpd": "0.2.2",
     "com.gpc.sdk.module.push": "0.3.0",
     "com.gpc.sdk.module.operations": "0.4.0",
+    "com.gpc.sdk.peapod.base": "1.3.0",
     "com.gpc.sdk.module.webview": "0.1.0",
     "com.gpc.sdk.module.uniwebview": "0.1.0",
     "com.gpc.sdk.module.zfbrowser": "0.1.0",
