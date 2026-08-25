@@ -21,6 +21,17 @@ There are no CLI build commands — builds are performed through the Unity Edito
 
 ## Architecture
 
+### Boot Sequence
+
+The game uses a two-stage boot — USDK must complete before GF takes over:
+
+1. **Launch scene** → `LunchGameBootstrap` (MonoBehaviour in `Assets/GameMain/Scripts/Launch/`)
+   - Loads `USDKUI` scene additively
+   - Initializes GPC SDK (`Kungfu.ShareInstance`) with `GameId = "40001902021"`
+   - Runs agreement signing → app config loading (`server_config_v3`) → quick login
+   - On successful login: loads `GameStart` scene
+2. **GameStart scene** → `GameEntry` singleton → GF Procedure FSM starts
+
 ### Game Flow (Procedures)
 
 GF uses a **Procedure FSM** to control overall game flow. Each procedure is a state:
@@ -33,7 +44,7 @@ ProcedureLaunch → ProcedureSplash → ProcedureCheckVersion → ProcedureCheck
 
 All procedures are in `Assets/GameMain/Scripts/Procedure/`. To add new game flow states, subclass `ProcedureBase` and register in the Procedure component on the GameFramework prefab.
 
-### Entry Point
+### Entry Point (GF)
 
 `GameEntry` (MonoBehaviour singleton) exposes all GF components as static properties:
 - `GameEntry.Builtin.cs` — wraps built-in GF components (Entity, UI, Sound, Scene, Resource, etc.)
@@ -87,7 +98,35 @@ All UI forms inherit from `UGuiForm` (or `UIGuiFormEx`). Open UI via `GameEntry.
 - **ReferencePool**: For C# objects (Tower data, event args). Call `ReferencePool.Acquire<T>()` / `ReferencePool.Release(obj)`. Types must implement `IReference`.
 - **GF ObjectPool**: For Unity objects managed by the Entity and UI systems automatically.
 
-## Key Constants & Enums
+## USDK / GPC SDK Integration
+
+All USDK integration code is in `Assets/GameMain/Scripts/USDK/`. The SDK namespace is `GPC.*`.
+
+**Key classes:**
+- `PeapodSDKHelper` — static wrapper for Peapod analytics (init, consent, events, uninstall tracking). Methods are no-ops in Editor/standalone.
+- `USDKGameDelegateImpl` — `IGPCGameDelegate` implementation (game metadata for SDK)
+- `USDKUIScene` — singleton that holds the UGUI canvas loaded from the `USDKUI` scene
+- Listener/callback `*Impl` classes — one per SDK callback interface (agreement signing, app conf, quick login, account UI, session errors)
+
+**Platform guards:** Most `PeapodSDKHelper` methods are wrapped in `#if (UNITY_ANDROID || UNITY_IOS) && !UNITY_EDITOR` — they're intentionally inert in the Editor. WebView uses `ZFBrowserWebViewFactoryImpl` on non-mobile platforms and `UniWebViewFactoryImpl` on Android/iOS.
+
+**Google login:** `GPCGoogleAccountProfileWindowsImpl` requires `YOUR_CLIENT_ID` / `YOUR_CLIENT_SECRET` placeholders replaced before a desktop build. Mobile uses `GPCGoogleAccountProfileMobileImpl`.
+
+**Config keys to update for a real game:**
+- `GameId` in `LunchGameBootstrap.cs` (Apollo backend)
+- `AppsFlyerDevKey` / `AppleId` in `PeapodSDKHelper.cs`
+- App config key `"server_config_v3"` in `LoadAppConf()`
+
+## Editor Tooling
+
+Editor scripts live in `Assets/GameMain/Scripts/Editor/`. DataTable and Localization code is generated — do not hand-edit files in `Assets/GameMain/Scripts/DataTable/` or the localization outputs.
+
+- **DataTableGenerator**: Reads Excel → generates C# reader classes in `DataTable/` and binary data assets
+- **LocalizationDictionaryGenerator**: Generates localization dictionary C# from source sheets
+- **EnumGenerator**: Generates enum files from configuration
+- Run these from Unity Editor menus (GameMain > ...) after modifying Excel data files
+
+
 
 | File | Purpose |
 |------|---------|
@@ -103,4 +142,3 @@ All UI forms inherit from `UGuiForm` (or `UIGuiFormEx`). Open UI via `GameEntry.
 - **New UI form**: Subclass `UGuiForm`, add to `EnumUIForm`, create prefab, register in `DataUI` DataTable.
 - **New event**: Create `XxxEventArgs : GameEventArgs`, implement `IReference`, register `EventId` as a static `int` field.
 - **New data manager**: Subclass `DataBase`, register in `GameEntry.Custom.cs`.
-- 

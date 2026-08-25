@@ -1,24 +1,24 @@
 {
   "dependencies": {
     "com.gpc.sdk.base": {
-      "version": "0.21.0-su.20",
+      "version": "0.21.0-su.23",
       "depth": 0,
       "source": "registry",
       "dependencies": {
-        "com.gpc.sdk.bridge": "0.7.0",
+        "com.gpc.sdk.bridge": "0.8.0",
         "com.gpc.sdk.fork.icsharpcode.sharpziplib": "0.1.0"
       },
       "url": "http://10.0.3.127:4873"
     },
     "com.gpc.sdk.bridge": {
-      "version": "0.7.0",
+      "version": "0.8.0",
       "depth": 0,
       "source": "registry",
       "dependencies": {},
       "url": "http://10.0.3.127:4873"
     },
     "com.gpc.sdk.diting": {
-      "version": "0.21.0-su.20",
+      "version": "0.21.0-su.23",
       "depth": 0,
       "source": "registry",
       "dependencies": {},
@@ -32,7 +32,7 @@
       "url": "http://10.0.3.127:4873"
     },
     "com.gpc.sdk.module.cpd": {
-      "version": "0.2.2",
+      "version": "0.4.0",
       "depth": 0,
       "source": "registry",
       "dependencies": {
@@ -41,16 +41,14 @@
       "url": "http://10.0.3.127:4873"
     },
     "com.gpc.sdk.module.operations": {
-      "version": "0.4.0",
+      "version": "0.7.0",
       "depth": 0,
       "source": "registry",
-      "dependencies": {
-        "com.gpc.sdk.bridge": "0.4.0"
-      },
+      "dependencies": {},
       "url": "http://10.0.3.127:4873"
     },
     "com.gpc.sdk.module.push": {
-      "version": "0.3.0",
+      "version": "0.4.0",
       "depth": 0,
       "source": "registry",
       "dependencies": {
@@ -59,21 +57,21 @@
       "url": "http://10.0.3.127:4873"
     },
     "com.gpc.sdk.module.uniwebview": {
-      "version": "0.1.0",
+      "version": "0.3.0",
       "depth": 0,
       "source": "registry",
       "dependencies": {},
       "url": "http://10.0.3.127:4873"
     },
     "com.gpc.sdk.module.webview": {
-      "version": "0.1.0",
+      "version": "0.3.0",
       "depth": 0,
       "source": "registry",
       "dependencies": {},
       "url": "http://10.0.3.127:4873"
     },
     "com.gpc.sdk.module.zfbrowser": {
-      "version": "0.1.0",
+      "version": "0.3.0",
       "depth": 0,
       "source": "registry",
       "dependencies": {},
@@ -94,7 +92,7 @@
       "url": "http://10.0.3.127:4873"
     },
     "com.gpc.sdk.module.zfbrowser.w64": {
-      "version": "0.1.0",
+      "version": "0.2.0",
       "depth": 0,
       "source": "registry",
       "dependencies": {},
@@ -108,18 +106,18 @@
       "url": "http://10.0.3.127:4873"
     },
     "com.gpc.sdk.resource.i18n.slategrey": {
-      "version": "0.21.0-su.20",
+      "version": "0.21.0-su.23",
       "depth": 0,
       "source": "registry",
       "dependencies": {},
       "url": "http://10.0.3.127:4873"
     },
     "com.gpc.sdk.resource.theme.slategrey": {
-      "version": "0.21.0-su.20",
+      "version": "0.21.0-su.23",
       "depth": 0,
       "source": "registry",
       "dependencies": {
-        "com.gpc.sdk.resource.i18n.slategrey": "0.21.0-su.20"
+        "com.gpc.sdk.resource.i18n.slategrey": "0.21.0-su.23"
       },
       "url": "http://10.0.3.127:4873"
     },
