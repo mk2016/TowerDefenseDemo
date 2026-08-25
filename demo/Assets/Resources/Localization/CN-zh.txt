@@ -1,0 +1,14 @@
+﻿{
+  "texts": {
+    "SUCCESS":"操作成功",
+	"COMMON_ERROR":"操作失败",
+    "BIND_FAILED":"绑定失败。",
+    "AGREEMENT_SIGNING_LIMIT":"24小时后再试或者这个场景下不需要请求协议同意情况。",
+    "REALNAME_VERIFICATION_UNAUTHORIZED":"该账号未实名认证，请先认证。",
+    "REALNAME_VERIFICATION_SUMBITTED":"该账号已提交实名信息认证，请稍后。",
+    "REALNAME_VERIFICATION_DENIED":"该账号实名认证被拒绝，请重新认证。",
+    "REALNAME_VERIFICATION_AUTHORIZED":"该账号已完成实名认证。",
+    "REALNAME_VERIFICATION_UNKNOWN":"未知实名认证错误，请重新认证。",
+    "CANCEL":"取消"
+  }
+}

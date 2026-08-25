@@ -1,0 +1,111 @@
+{
+  "checkUnitySetting": {
+    "onOff": true
+  },
+  "mainActivity": {
+    "onOff": true
+  },
+  "hardwareAccelerated": {
+    "onOff": false
+  },
+  "debuggable": {
+    "onOff": false
+  },
+  "permission": {
+    "onOff": true,
+    "googleGmsAdId": false,
+    "accessNetworkState": false,
+    "accessWifiState": false,
+    "postNotification": false,
+    "camera": false,
+    "recordAudio": false,
+    "readMediaAudio": false,
+    "readCalendar": false,
+    "writeCalendar": false,
+    "readExternalStorage": false,
+    "billing": false,
+    "tip": false,
+    "readMediaVisualUserSelected": false,
+    "readMediaImages": false,
+    "readMediaVideo": false,
+    "writeExternalStorage": false
+  },
+  "passportWebOrientation": {
+    "onOff": false
+  },
+  "fcm": {
+    "onOff": true,
+    "pushSmallIconPath": "Assets/GPC/GPC.Diting/Editor/GAME_RESOURCES/notification_small_icon.png",
+    "pushLargeIconPath": "Assets/GPC/GPC.Diting/Editor/GAME_RESOURCES/notification_large_icon.png",
+    "appsflyerUninstall": true,
+    "appsflyerOaid": true,
+    "isCustomMsgService": false,
+    "customMsgServiceJavaName": ""
+  },
+  "googlePlayLogin": {
+    "onOff": false,
+    "googleClientId": "321535022014-svnuaa6cecdlfstb151aoucs4vov96lh.apps.googleusercontent.com",
+    "googlePlayLoginSDK": true
+  },
+  "googlePlayPay": {
+    "onOff": false,
+    "googlePlayCoreV2": true,
+    "newReview": true,
+    "usedUMP": false
+  },
+  "googlePlayGameService": {
+    "onOff": false,
+    "gameServicesProjectId": "321535022014"
+  },
+  "huaweiPay": {
+    "onOff": false,
+    "huaweiAdsIdentifier": true
+  },
+  "samsung": {
+    "onOff": false
+  },
+  "xiaomiPay": {
+    "onOff": false,
+    "isTest": true
+  },
+  "mainlandChina": {
+    "onOff": false,
+    "usePaySubModule": false,
+    "wechatPay": true,
+    "wechatAppId": "wxf3cba2d61b4a1e2e",
+    "wechatAppBundleId": "com.igg.android.kingdomsmobile",
+    "alipay": true
+  },
+  "speechToText": {
+    "onOff": false,
+    "microsoft": true,
+    "google": true
+  },
+  "VKontakte": {
+    "onOff": false,
+    "VKAppId": "51614024",
+    "newSdk": true
+  },
+  "videoPreview": {
+    "onOff": false
+  },
+  "fixBuild": {
+    "onOff": false,
+    "removeManifestPackage": false,
+    "gradleAddNamespace": false
+  },
+  "facebook": {
+    "onOff": false,
+    "appId": "212915212149962",
+    "clientToken": "8835125fbf9ea1d56cc471a8f30430fd"
+  },
+  "adConfig": {
+    "onOff": false,
+    "channelFlagText": ""
+  },
+  "ruStore": {
+    "onOff": false,
+    "addGradle": true,
+    "addSchme": "ocean"
+  }
+}

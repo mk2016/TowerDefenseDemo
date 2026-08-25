@@ -1,0 +1,53 @@
+apply plugin: 'com.android.library'
+
+dependencies {
+    api fileTree(dir: 'libs', include: '*.jar')
+    compileOnly fileTree(dir: 'extrasLibs', include: '*.jar')
+    compileOnly fileTree(dir: 'unitylibs', include: '*.jar')
+}
+
+android {
+    // IntegrationTools namespace Start
+    // IntegrationTools namespace End
+    
+    compileSdkVersion 27
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+    sourceSets {
+        main {
+            manifest.srcFile 'AndroidManifest.xml'
+            java.srcDirs = ['src']
+            aidl.srcDirs = ['src']
+            jniLibs.srcDirs = ['libs']
+            res.srcDirs = ['res']
+            assets.srcDirs = ['assets']
+        }
+        debug.setRoot('build-types/debug')
+        release.setRoot('build-types/release')
+    }
+    defaultConfig {
+        consumerProguardFiles 'proguard-project.txt'
+        multiDexEnabled true
+        minSdkVersion 14
+        targetSdkVersion 19
+    }
+    packagingOptions {    
+        doNotStrip "*/armeabi/libfish.so"
+        doNotStrip "*/armeabi-v7a/libfish.so"
+        doNotStrip "*/arm64-v8a/libfish.so"
+        doNotStrip "*/x86/libfish.so"
+        doNotStrip "*/x86_64/libfish.so"
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-project.txt'
+        }
+    }
+    lintOptions {
+        abortOnError false
+    }
+}

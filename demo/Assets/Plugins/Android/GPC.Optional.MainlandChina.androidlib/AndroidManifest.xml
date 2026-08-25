@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.gpc.sdk.option.mainlandChain" android:versionCode="1" android:versionName="1.0">
+  <application>
+    <!-- 同时接登录与支付，一定要分开设置两个回调activity，否则将有一个回调结果无法收到-->
+    <!-- 微信支付开始 微信支付回调必须 ， 此配置需要根据 bundleId 设置，由 Diting 写入-->
+    <!--        <activity android:name=".wxapi.WXPayEntryActivity" android:configChanges="keyboardHidden|orientation|screenSize" android:exported="true" android:launchMode="singleTop" />-->
+    <!-- 微信支付结束 -->
+  </application>
+  <queries>
+    <!-- 微信支付SDK-->
+    <package android:name="com.tencent.mm" />
+    <!-- 支付宝支付SDK-->
+    <package android:name="com.eg.android.AlipayGphone" />
+  </queries>
+</manifest>

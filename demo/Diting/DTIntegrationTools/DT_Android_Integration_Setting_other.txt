@@ -1,0 +1,86 @@
+{
+  "checkUnitySetting": {
+    "onOff": true
+  },
+  "mainActivity": {
+    "onOff": true
+  },
+  "hardwareAccelerated": {
+    "onOff": true
+  },
+  "debuggable": {
+    "onOff": false
+  },
+  "permission": {
+    "onOff": true,
+    "googleGmsAdId": true,
+    "accessNetworkState": true,
+    "accessWifiState": true,
+    "billing": false,
+    "postNotification": false,
+    "camera": false,
+    "recordAudio": false,
+    "readMediaImages": false,
+    "readMediaVideo": false,
+    "readMediaAudio": false,
+    "readMediaVisualUserSelected": false,
+    "readCalendar": false,
+    "writeCalendar": false,
+    "readExternalStorage": false,
+    "writeExternalStorage": false
+  },
+  "passportWebOrientation": {
+    "onOff": true
+  },
+  "fcm": {
+    "onOff": true,
+    "pushSmallIconPath": "",
+    "pushLargeIconPath": "",
+    "appsflyerUninstall": true,
+    "appsflyerOaid": false,
+    "isCustomMsgService": false,
+    "customMsgServiceJavaName": ""
+  },
+  "googlePlayLogin": {
+    "onOff": true,
+    "googleClientId": null
+  },
+  "googlePlayPay": {
+    "onOff": true,
+    "googlePlayCoreV2": false,
+    "newReview": false,
+    "usedUMP": false
+  },
+  "googlePlayGameService": {
+    "onOff": false,
+    "gameServicesProjectId": null
+  },
+  "huaweiPay": {
+    "onOff": false,
+    "huaweiAdsIdentifier": false
+  },
+  "samsung": {
+    "onOff": false
+  },
+  "xiaomiPay": {
+    "onOff": false,
+    "isTest": false
+  },
+  "wechatPay": {
+    "onOff": false,
+    "wechatAppId": null,
+    "wechatAppBundleId": null
+  },
+  "speechToText": {
+    "onOff": false,
+    "microsoft": false,
+    "google": false
+  },
+  "VKontakte": {
+    "onOff": false,
+    "VKAppId": null
+  },
+  "videoPreview": {
+    "onOff": false
+  }
+}

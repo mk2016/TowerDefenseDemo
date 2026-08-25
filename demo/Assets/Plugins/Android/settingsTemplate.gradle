@@ -1,0 +1,37 @@
+pluginManagement {
+    repositories {
+        **ARTIFACTORYREPOSITORY**
+        gradlePluginPortal()
+        google()
+        mavenCentral()
+    }
+}
+
+include ':launcher', ':unityLibrary'
+**INCLUDES**
+
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.PREFER_SETTINGS)
+    repositories {
+        **ARTIFACTORYREPOSITORY**
+        maven { url 'https://repo1.maven.org/maven2/' }
+        maven { url "https://artifactory-external.vkpartner.ru/artifactory/maven" }
+        maven { url "https://maven.google.com" }
+        maven { url 'https://csspeechstorage.blob.core.windows.net/maven/' }
+        maven { url 'https://developer.huawei.com/repo/' }
+        google()
+// Android Resolver Repos Start
+        def unityProjectPath = $/file:///**DIR_UNITYPROJECT**/$.replace("\\", "/")
+        maven {
+            url (unityProjectPath + "/Assets/GeneratedLocalRepo/Firebase/m2repository") // Assets/Firebase/Editor/AnalyticsDependencies.xml:18, Assets/Firebase/Editor/AppDependencies.xml:22, Assets/Firebase/Editor/AuthDependencies.xml:20, Assets/Firebase/Editor/CrashlyticsDependencies.xml:20, Assets/Firebase/Editor/DatabaseDependencies.xml:22
+        }
+        mavenLocal()
+// Android Resolver Repos End
+        maven { url "https://artifactory-external.vkpartner.ru/artifactory/vkid-sdk-android/" }
+        maven { url "https://artifactory-external.vkpartner.ru/artifactory/maven/" }
+        maven { url "https://mvn.getui.com/nexus/content/repositories/releases/" }
+        flatDir {
+            dirs "${project(':unityLibrary').projectDir}/libs", "libs", "${project(':unityLibrary').projectDir}/GPC.Base.androidlib/libs", "${project(':unityLibrary').projectDir}/GPC.Module.Push.androidlib/libs", "${project(':unityLibrary').projectDir}/Ocean.androidlib/libs"
+        }
+    }
+}

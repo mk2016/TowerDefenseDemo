@@ -1,0 +1,7 @@
+ManifestFileVersion: 0
+CRC: 484732111
+AssetBundleManifest:
+  AssetBundleInfos:
+    Info_0:
+      Name: sdkuimodule_android
+      Dependencies: {}

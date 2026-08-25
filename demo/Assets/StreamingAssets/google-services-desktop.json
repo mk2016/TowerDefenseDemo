@@ -1,0 +1,99 @@
+{
+  "project_info": {
+    "project_number": "888213571477",
+    "firebase_url": "https://iggsdkdemo-203406.firebaseio.com",
+    "project_id": "iggsdkdemo-203406",
+    "storage_bucket": "iggsdkdemo-203406.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:888213571477:android:26e5996686778b24",
+        "android_client_info": {
+          "package_name": "com.igg.android.demo02"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "888213571477-4t57p4ja52rv7l0cs186t5hdr0tef8fn.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.igg.android.demo02",
+            "certificate_hash": "6d92eea57f92dc83b2b96df82ed788d20b87bc55"
+          }
+        },
+        {
+          "client_id": "888213571477-gjab9mjfg0jse0iju5fc3fo51j93drn7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB7R4aGgGTnXVabsy_euDgN4PqUIOf7z4s"
+        }
+      ],
+      "services": {
+        "analytics_service": {
+          "status": 1
+        },
+        "appinvite_service": {
+          "status": 2,
+          "other_platform_oauth_client": [
+            {
+              "client_id": "888213571477-gjab9mjfg0jse0iju5fc3fo51j93drn7.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        },
+        "ads_service": {
+          "status": 2
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:888213571477:android:85420145d1ab13c3",
+        "android_client_info": {
+          "package_name": "com.igg.sdk.test"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "888213571477-dsvpcbla0ftakc3b7v6koqoqb9su8dd9.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.igg.sdk.test",
+            "certificate_hash": "d1af3706ed254db29e9984f2d87a7d624f2d87c0"
+          }
+        },
+        {
+          "client_id": "888213571477-gjab9mjfg0jse0iju5fc3fo51j93drn7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB7R4aGgGTnXVabsy_euDgN4PqUIOf7z4s"
+        }
+      ],
+      "services": {
+        "analytics_service": {
+          "status": 1
+        },
+        "appinvite_service": {
+          "status": 2,
+          "other_platform_oauth_client": [
+            {
+              "client_id": "888213571477-gjab9mjfg0jse0iju5fc3fo51j93drn7.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        },
+        "ads_service": {
+          "status": 2
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

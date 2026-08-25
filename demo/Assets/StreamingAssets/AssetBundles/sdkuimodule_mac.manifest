@@ -1,0 +1,420 @@
+ManifestFileVersion: 0
+CRC: 3062779243
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 49b8e815f025579ce8dd00dd763a7dbe
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 9c9d0efe8719c3a250aa1539939a5942
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 74
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+- Class: 95
+  Script: {instanceID: 0}
+- Class: 114
+  Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 1aa08ab6e0800fa44ae55d278d1423e3, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 9085046f02f69544eb97fd06b6048fe2, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 2a4db7a114972834c8e4117be1d82ba3, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 8f269a02320ed4ab1a11752f681b4743, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 8a8695521f0d02e499659fee002a26c2, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 3245ec927659c4140ac4f8d17403cc18, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 306cc8c2b49d7114eaa3623786fc2126, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 31a19414c41e5ae4aae2af33fee712f6, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 59f8146938fff824cb5fd77236b75775, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: d199490a83bb2b844b9695cbf13b01ef, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 30649d3a9faa99c48a7b1166b86bf2a0, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+- Class: 115
+  Script: {instanceID: 0}
+- Class: 128
+  Script: {instanceID: 0}
+- Class: 212
+  Script: {instanceID: 0}
+- Class: 213
+  Script: {instanceID: 0}
+- Class: 222
+  Script: {instanceID: 0}
+- Class: 224
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIProfileManagement/account_manager_steam_icon_yellow_g.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Prefabs/Account/AccountRelogin.Type.Item.YellowG.prefab
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Prefabs/Account/AccountSwitching.Type.Item.YellowG.prefab
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Prefabs/AndroidPermission/RationaleForShowSystemPermissionDialogPortraitSlateGrey.prefab
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Prefabs/Account/AccountUIProfileManagementPanelPortraitSlateGrey.prefab
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Prefabs/AgreementSigning/AgreementSigningKoreaDialogSlateGrey.prefab
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIAccountSwitching/account_switching_icon_facebook_yellow_g.png
+- Assets/GPC/GPC.Base/Resources/GPCSDK/Animation/AgreementSigning/AgreementSigningListDialogEnter.anim
+- Assets/GPC/GPC.Base/Resources/GPCSDK/Animation/AppRating/AppRatingMinimizedDialogExit.anim
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIAccountRelogin/contact_us_slategrey.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Browser/brower_home_black.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIProfileManagement/account_manager_vk_icon_slategrey.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIProfileManagement/account_manager_device_icon_slategrey.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Prefabs/AppRating/AppRatingStandardNegativeSubmitSuccessDialogSlateGrey.prefab
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Prefabs/Account/AccountLogin.Type.Item.SlateGrey.prefab
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIAccountLogin/last_used_yellow_g.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIAccountLogin/bg_xiaomi_slategrey.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIAccountSwitching/account_switching_icon_exchange_yellow_g.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Prefabs/Account/AccountUIAccountLoginPanelYellowG.prefab
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Prefabs/Account/AccountManager.Bind.Item.Devices.Portrait.SlateGrey.prefab
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Prefabs/Account/AccountUIAccountLoginPanelSlateGrey.prefab
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Prefabs/Account/AccountManager.Bind.Item.Portrait.SlateGrey.prefab
+- Assets/GPC/GPC.Base/Resources/GPCSDK/Animation/AppRating/AppRatingStandardNegativeSubmitSuccessDialogEnter.anim
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIAccountRelogin/account_switching_tip_icon_yellow_g.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIAccountRelogin/account_relogin_tip_icon_slategrey.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIProfileManagement/account_manager_facebook_icon_yellow_g.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIProfileManagement/account_manager_account_icon_slategrey.png
+- Assets/GPC/GPC.Base/Resources/GPCSDK/Animation/AppRating/AppRatingStandardNegativeSubmitSuccessDialog.controller
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIProfileManagement/account_manager_google_pgs_icon_slategrey.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Tools/common_error_dialog_close_yellow_g.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIAccountRelogin/account_relogin_tip_info_bg_slategrey.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/AgreementSigning/agreement_sign_scrollbar_yellow_g.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Prefabs/AppRating/AppRatingStandardNegativeDialogSlateGrey.prefab
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIAccountRelogin/contact_us_yellow_g.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Prefabs/AgreementSigning/AgreementSignedConfirmDialogYellowG.prefab
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIProfileManagement/account_manager_samsung_icon_yellow_g.png
+- Assets/GPC/GPC.Base/Resources/GPCSDK/Animation/AppRating/AppRatingStandardNegativeSubmitDialogExit.anim
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Prefabs/Account/AccountUIAccountLoginPanelRootSlateGrey.prefab
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Prefabs/Tools/GPC_UI_Common_NavBarYellowG.prefab
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Prefabs/AppRating/AppRatingStandardDialogYellowG.prefab
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIAccountSwitching/account_switching_icon_player_yellow_g.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Prefabs/Account/AccountUIAccountReloginPanelSlateGrey.prefab
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIProfileManagement/account_manager_login_type_icon_yellow_g.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Browser/brower_back_black.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Prefabs/Account/AccountManager.Bind.Item.YellowG.prefab
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Prefabs/AndroidPermission/RationaleForGoSystemPermissionSettingsDialogYellowG.prefab
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Prefabs/Account/AccountUIProfileManagementPanelSlateGrey.prefab
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Prefabs/AppRating/AppRatingMinimizedDialogPortraitYellowG.prefab
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIProfileManagement/account_manager_apple_icon_yellow_g.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIAccountSwitching/account_switching_button_bg_disabled_yellow_g.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIProfileManagement/account_manager_account_security_icon_yellow_g.png
+- Assets/GPC/GPC.Base/Resources/GPCSDK/Animation/AgreementSigning/AgreementSigningDialog.controller
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIProfileManagement/account_manager_xiaomi_icon_slategrey.png
+- Assets/GPC/GPC.Base/Resources/GPCSDK/Animation/Account/AccountUIAccountSwitchingPanelExit.anim
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIProfileManagement/account_manager_wechat_icon_yellow_g.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Prefabs/AppRating/AppRatingStandardPraiseDialogPortraitSlateGrey.prefab
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIProfileManagement/account_manager_security_level_icon_safe_slategrey.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Prefabs/AndroidPermission/RationaleForGoSystemPermissionSettingsDialogSlateGrey.prefab
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Prefabs/AgreementSigning/AgreementSigningDialogSlateGrey.prefab
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIProfileManagement/account_manager_unrealname_icon_slategrey.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Prefabs/Tools/ErrorTipDialogYellowG.prefab
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIAccountSwitching/account_switching_icon_huawei_yellow_g.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/AgreementSigning/agreement_sign_agree_pure_unable_slategrey.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Prefabs/AppRating/AppRatingStandardPraiseDialogYellowG.prefab
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIAccountRelogin/acount_login_bg_left_yellow_g.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIProfileManagement/account_manager_realname_icon_slategrey.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Prefabs/AppRating/AppRatingStandardDialogSlateGrey.prefab
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIProfileManagement/account_manager_switch_icon_yellow_g.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIProfileManagement/account_manager_realname_icon_yellow_g.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Prefabs/AppRating/AppRatingStandardNegativeDialogYellowG.prefab
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Prefabs/SlateGrey/StyleType.prefab
+- Assets/GPC/GPC.Base/Resources/GPCSDK/Animation/AgreementSigning/AgreementSignedDialog.controller
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/AgreementSigning/agreement_sign_unselect_bg_slategrey.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/AppRating/apprating_love_slategrey.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Prefabs/AgreementSigning/AgreementSignedDialogSlateGrey.prefab
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIAccountSwitching/account_switching_icon_gamecenter_yellow_g.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Prefabs/Account/AccountUIAccountSwitchingPanelPortraitYellowG.prefab
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Prefabs/Account/AccountUIAccountReloginPanelPortraitSlateGrey.prefab
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Prefabs/AppRating/AppRatingMinimizedDialogYellowG.prefab
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Prefabs/AgreementSigning/AgreementSigningKoreaPortraitDialogYellowG.prefab
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIAccountSwitching/account_switching_icon_apple_slate_grey.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Prefabs/Account/AccountManager.Bind.Item.Devices.Portrait.YellowG.prefab
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Prefabs/AgreementSigning/AgreementSigningKoreaPortraitDialogSlateGrey.prefab
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIAccountLogin/bg_device_slategrey.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIProfileManagement/account_manager_huawei_icon_slategrey.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Tools/common_button_yellow_border_yellow_g.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIAccountLogin/bg_steam_slategrey.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Prefabs/AppRating/AppRatingStandardDialogPortraitSlateGrey.prefab
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Prefabs/Account/AccountManager.Bind.Item.SlateGrey.prefab
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIAccountSwitching/account_switching_back_yellow_g.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Browser/brower_home_white.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIAccountSwitching/account_switching_icon_device_light_yellow_g.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Prefabs/Tools/LoadingDialogYellowG.prefab
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Prefabs/AndroidPermission/RationaleForGoSystemPermissionSettingsDialogPortraitSlateGrey.prefab
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Tools/tool_ok_slategrey.png
+- Assets/GPC/GPC.Base/Resources/GPCSDK/Animation/Account/AccountUIProfileManagementPanelExit.anim
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Prefabs/AgreementSigning/SignedAgreementsEntranceYellowG.prefab
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIProfileManagement/account_manager_facebook_icon_slategrey.png
+- Assets/GPC/GPC.Base/Resources/GPCSDK/Animation/AppRating/AppRatingStandardNegativeDialogEnter.anim
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Prefabs/Tools/LoadingDialogSlateGrey.prefab
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Prefabs/Account/AccountUIAccountSwitchingPanelSlateGrey.prefab
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIProfileManagement/account_manager_steam_icon_slategrey.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Prefabs/AgreementSigning/AgreementSigningEuropePortraitDialogYellowG.prefab
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Prefabs/Compliance/ComplianceDialogPortraitYellowG.prefab
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Browser/brower_close_black.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIAccountLogin/bg_gamecenter_yellow_g.png
+- Assets/GPC/GPC.Base/Resources/GPCSDK/Animation/AndroidPermission/AndroidPermissionPanelEnter.anim
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Prefabs/Account/AccountManager.Bind.Item.Devices.SlateGrey.prefab
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIAccountSwitching/account_switching_icon_xiaomi_slate_grey.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/AppRating/apprating_star_nomal_yellow_g.png
+- Assets/GPC/GPC.Base/Resources/GPCSDK/Animation/AppRating/AppRatingStandardNegativeDialogExit.anim
+- Assets/GPC/GPC.Base/Resources/GPCSDK/Animation/AppRating/AppRatingStandardPraiseDialogEnter.anim
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIAccountSwitching/account_switching_back_slategrey.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIAccountSwitching/account_switching_icon_device_disable_slate_grey.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIAccountSwitching/account_switching_icon_facebook_slate_grey.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Prefabs/ModuleMock/PurchaseDialogSlateGrey.prefab
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Prefabs/Account/AccountUIAccountLoginPanelPortraitYellowG.prefab
+- Assets/GPC/GPC.Base/Resources/GPCSDK/Animation/AgreementSigning/AgreementSigningAgreeDialogExit.anim
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Prefabs/AgreementSigning/AgreementSigningPortraitDialogSlateGrey.prefab
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIAccountSwitching/account_switching_icon_wechat_slate_grey.png
+- Assets/GPC/GPC.Base/Resources/GPCSDK/Animation/Tools/Loading.anim
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/AgreementSigning/agreement_sign_checkbox_unselect_slategrey.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Prefabs/Account/AccountUIAccountSwitchingPanelYellowG.prefab
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIAccountSwitching/account_switching_icon_google_slate_grey.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Prefabs/Account/AccountUIAccountReloginPanelYellowG.prefab
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIAccountLogin/last_used_allows_yellow_g.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/AgreementSigning/agreement_sign_unselect_bg_yellow_g.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIAccountSwitching/account_switching_icon_device_yellow_g.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIProfileManagement/account_manager_gamecenter_icon_slategrey.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Prefabs/ModuleMock/PurchaseDialogYellowG.prefab
+- Assets/GPC/GPC.Base/Resources/GPCSDK/Animation/AppRating/AppRatingStandardNegativeSubmitDialog.controller
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Browser/brower_reload_bg.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Prefabs/AgreementSigning/AgreementSignedConfirmPortraitDialogSlateGrey.prefab
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIAccountLogin/account_login_customer_slategrey.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIAccountSwitching/account_switching_icon_gpc_slate_grey.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Prefabs/Tools/ErrorTipDialogPortraitYellowG.prefab
+- Assets/GPC/GPC.Base/Resources/GPCSDK/Animation/AppRating/AppRatingStandardNegativeSubmitDialogEnter.anim
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Browser/brower_home_black.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Browser/brower_processbar_bg.png
+- Assets/GPC/GPC.Base/Resources/GPCSDK/Animation/AppRating/AppRatingStandardDialogExit.anim
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIAccountSwitching/account_switching_icon_steam_yellow_g.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Prefabs/AppRating/AppRatingStandardNegativeSubmitDialogPortraitYellowG.prefab
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/AgreementSigning/agreement_sign_select_bg_slategrey.png
+- Assets/GPC/GPC.Base/Resources/GPCSDK/Animation/AppRating/AppRatingStandardDialogEnter.anim
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIProfileManagement/account_manager_google_icon_slategrey.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Prefabs/AgreementSigning/AgreementSigningDialogYellowG.prefab
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Prefabs/AppRating/AppRatingStandardNegativeDialogPortraitYellowG.prefab
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIAccountLogin/bg_google_yellow_g.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIProfileManagement/account_manager_google_pgs_icon_yellow_g.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Prefabs/AgreementSigning/AgreementSignListDialogSlateGrey.prefab
+- Assets/GPC/GPC.Base/Resources/GPCSDK/Animation/AppRating/AppRatingStandardNegativeDialog.controller
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Prefabs/Account/AccountUIProfileManagementPanelPortraitYellowG.prefab
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Prefabs/AgreementSigning/AgreementSignedConfirmPortraitDialogYellowG.prefab
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/AgreementSigning/agreement_sign_message_bg_slategrey.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Browser/brower_home_white.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIAccountLogin/bg_gamecenter_slategrey.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIProfileManagement/account_manager_security_level_danger_slategrey.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Browser/brower_back_black.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Prefabs/Compliance/ComplianceDialogYellowG.prefab
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIProfileManagement/account_bt_bg_hl_slategrey.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIAccountLogin/bg_vk_slategrey.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/AgreementSigning/agreement_sign_select_bg_yellow_g.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Prefabs/AgreementSigning/AgreementSigningEuropeDialogSlateGrey.prefab
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/AppRating/apprating_star_hightlight_yellow_g.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIProfileManagement/account_manager_apple_icon_slategrey.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/AgreementSigning/agreement_sign_checkbox_select_rect_slategrey.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Prefabs/AppRating/AppRatingStandardPraiseDialogPortraitYellowG.prefab
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/AppRating/apprating_sad_slategrey.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIAccountLogin/bg_xiaomi_yellow_g.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Browser/brower_close_black.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Prefabs/Account/AccountUIProfileManagementPanelYellowG.prefab
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIAccountSwitching/account_switching_icon_google_pgs_slate_grey.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Prefabs/AgreementSigning/SignedAgreementsEntranceSlateGrey.prefab
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIProfileManagement/account_manager_security_level_safe_slategrey.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/AgreementSigning/agreement_sign_agree_pure_unable_yellow_g.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIAccountLogin/bg_device_disable_slategrey.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Prefabs/Account/AccountManager.Bind.Item.Portrait.YellowG.prefab
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIAccountLogin/bg_device_yellow_g.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIProfileManagement/account_common_bg_slategrey.jpg
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Prefabs/AppRating/AppRatingStandardNegativeSubmitSuccessDialogYellowG.prefab
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/AgreementSigning/agreement_sign_europe_left_yellow_g.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Prefabs/Account/AccountLogin.Type.Item.YellowG.prefab
+- Assets/GPC/GPC.Base/Resources/GPCSDK/Animation/Account/AccountUIAccountSwitchingPanel.controller
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Prefabs/Tools/PrefabsVersionSlateGrey.prefab
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIAccountLogin/bg_google_slategrey.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/AppRating/apprating_smile_slategrey.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Prefabs/Account/AccountRelogin.Type.Item.SlateGrey.prefab
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/AppRating/apprating_star_nomal_slategrey.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIAccountLogin/bg_apple_yellow_g.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIAccountLogin/bg_google_pgs_slategrey.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/AppRating/apprating_input_bg_yellow_g.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIProfileManagement/account_manager_xiaomi_icon_yellow_g.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/AgreementSigning/agreement_sign_checkbox_select_yellow_g.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Prefabs/AgreementSigning/AgreementSignListDialogYellowG.prefab
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Tools/tool_loading_slategrey.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIProfileManagement/account_manager_account_icon_yellow_g.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Prefabs/UIModuleRoot.prefab
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIProfileManagement/account_manager_account_security_icon_slategrey.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Prefabs/AppRating/AppRatingStandardDialogPortraitYellowG.prefab
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Prefabs/Account/AccountUIAccountLoginPanelRootYellowG.prefab
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Prefabs/AgreementSigning/AgreementSigningPortraitDialogYellowG.prefab
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIAccountSwitching/account_switching_icon_google_yellow_g.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIAccountSwitching/account_switching_icon_apple_yellow_g.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/AgreementSigning/agreement_sign_message_bg_yellow_g.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Prefabs/AgreementSigning/AgreementSigningKoreaDialogYellowG.prefab
+- Assets/GPC/GPC.Base/Resources/GPCSDK/Animation/AppRating/AppRatingMinimizedDialog.controller
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Prefabs/AgreementSigning/AgreementSignedPortraitDialogSlateGrey.prefab
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIAccountLogin/bg_device_disable_yellow_g.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/AppRating/apprating_star_hightlight_slategrey.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Prefabs/AgreementSigning/AgreementSignListPortraitDialogSlateGrey.prefab
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Prefabs/AgreementSigning/AgreementSigningEuropePortraitDialogSlateGrey.prefab
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIAccountSwitching/account_switching_icon_vk_yellow_g.png
+- Assets/GPC/GPC.Base/Resources/GPCSDK/Animation/AgreementSigning/AgreementSignedDisagreeDialogExit.anim
+- Assets/GPC/GPC.Base/Resources/GPCSDK/Animation/AgreementSigning/AgreementSigningAgreeDialogEnter.anim
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Browser/brower_reload_bg.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Prefabs/AgreementSigning/AgreementSigningEuropeDialogYellowG.prefab
+- Assets/GPC/GPC.Base/Resources/GPCSDK/Animation/AgreementSigning/AgreementSignListDialog.controller
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Prefabs/AppRating/AppRatingMinimizedDialogPortraitSlateGrey.prefab
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIAccountLogin/bg_apple_slategrey.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIAccountSwitching/account_switching_icon_device_slate_grey.png
+- Assets/GPC/GPC.Base/Resources/GPCSDK/Animation/AppRating/AppRatingStandardPraiseDialogExit.anim
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIAccountSwitching/account_switching_icon_steam_slate_grey.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Prefabs/AgreementSigning/AgreementSignedConfirmDialogSlateGrey.prefab
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIProfileManagement/account_manager_userid_icon_yellow_g.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/AgreementSigning/agreement_sign_warning_slategrey.png
+- Assets/GPC/GPC.Base/Resources/GPCSDK/Animation/AgreementSigning/AgreementSigningListDialogExit.anim
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIAccountLogin/bg_huawei_yellow_g.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIAccountLogin/last_used_slategrey.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Tools/common_logo_watermark.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Browser/brower_close_white.png
+- Assets/GPC/GPC.Base/Resources/GPCSDK/Animation/Account/AccountUIAccountSwitchingPanelEnter.anim
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIProfileManagement/account_common_bg_portrait_slategrey.jpg
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIProfileManagement/account_manager_device_icon_yellow_g.png
+- Assets/GPC/GPC.Base/Resources/GPCSDK/Animation/AgreementSigning/AgreementSignedDisagreeConfirmDialogEnter.anim
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Prefabs/Account/AccountUIAccountReloginPanelPortraitYellowG.prefab
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIProfileManagement/account_bt_bg_nl_slategrey.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/AgreementSigning/agreement_sign_agree_line_yellow_g.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Tools/tool_frame_white_bg_slategrey.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Prefabs/AppRating/AppRatingStandardNegativeDialogPortraitSlateGrey.prefab
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Prefabs/AndroidPermission/RationaleForShowSystemPermissionDialogSlateGrey.prefab
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Prefabs/Account/AccountManager.Bind.Item.Devices.YellowG.prefab
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIAccountSwitching/account_switching_icon_login_type_yellow_g.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIAccountLogin/bg_account_slategrey.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/AgreementSigning/agreement_sign_scrollbar_slategrey.png
+- Assets/GPC/GPC.Base/Resources/GPCSDK/Animation/Tools/ErrorTipDialogExit.anim
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIAccountSwitching/account_switching_icon_google_pgs_yellow_g.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIAccountLogin/bg_steam_yellow_g.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Prefabs/AndroidPermission/RationaleForGoSystemPermissionSettingsDialogPortraitYellowG.prefab
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIAccountLogin/bg_huawei_slategrey.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/AppRating/apprating_input_bg_slategrey.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIProfileManagement/account_manager_security_level_icon_danger_slategrey.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Prefabs/Tools/ErrorTipDialogSlateGrey.prefab
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Browser/brower_loading.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIProfileManagement/account_manager_huawei_icon_yellow_g.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Prefabs/Account/AccountUIAccountLoginPanelRootPortraitYellowG.prefab
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/AppRating/apprating_sad_yellow_g.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Tools/tool_close_slategrey.png
+- Assets/GPC/GPC.Base/Resources/GPCSDK/Animation/AgreementSigning/AgreementSignedDisagreeConfirmDialogExit.anim
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Prefabs/Account/AccountUIAccountSwitchingPanelPortraitSlateGrey.prefab
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Tools/tool_frame_bg_slategrey.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Prefabs/AppRating/AppRatingStandardPraiseDialogSlateGrey.prefab
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Prefabs/AgreementSigning/AgreementSignedPortraitDialogYellowG.prefab
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Tools/common_logo_yellow_g.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIProfileManagement/account_manager_gamecenter_icon_yellow_g.png
+- Assets/GPC/GPC.Base/Resources/GPCSDK/Animation/AndroidPermission/AndroidPermissionPanel.controller
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIAccountSwitching/account_switching_mask_slategrey_top.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Prefabs/Tools/PrefabsVersionYellowG.prefab
+- Assets/GPC/GPC.Base/Resources/GPCSDK/Animation/AppRating/AppRatingStandardDialog.controller
+- Assets/GPC/GPC.Base/Resources/GPCSDK/Animation/Account/AccountUIProfileManagementPanelEnter.anim
+- Assets/GPC/GPC.Base/Resources/GPCSDK/Animation/AppRating/AppRatingStandardPraiseDialog.controller
+- Assets/GPC/GPC.Base/Resources/GPCSDK/Animation/Account/AccountUIProfileManagementPanel.controller
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Prefabs/AppRating/AppRatingStandardNegativeSubmitDialogSlateGrey.prefab
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Prefabs/Tools/ErrorTipDialogPortraitSlateGrey.prefab
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIProfileManagement/account_manager_security_level_icon_yellow_g.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIAccountLogin/bg_wechat_yellow_g.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Browser/brower_back_white.png
+- Assets/GPC/GPC.Base/Resources/GPCSDK/Animation/Tools/LoadingIcon.controller
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Prefabs/AppRating/AppRatingMinimizedDialogSlateGrey.prefab
+- Assets/GPC/GPC.Base/Resources/GPCSDK/Animation/AppRating/AppRatingStandardNegativeSubmitSuccessDialogExit.anim
+- Assets/GPC/GPC.Base/Resources/GPCSDK/Animation/AgreementSigning/AgreementSignedConfirmDialog.controller
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/AgreementSigning/agreement_sign_europe_bottom_one_slategrey.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIAccountRelogin/acount_login_bg_right_yellow_g.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/AppRating/apprating_love_yellow_g.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Prefabs/AppRating/AppRatingStandardNegativeSubmitSuccessDialogPortraitSlateGrey.prefab
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Prefabs/Tools/GPC_UI_Common_NavBarSlateGrey.prefab
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIProfileManagement/account_manager_switch_icon_slategrey.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIAccountSwitching/account_switching_icon_vk_slate_grey.png
+- Assets/GPC/GPC.Base/Resources/GPCSDK/Animation/Tools/ErrorTipDialogRoot.controller
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Prefabs/Account/AccountUIAccountLoginPanelPortraitSlateGrey.prefab
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIAccountLogin/account_login_customer_yellow_g.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Prefabs/AppRating/AppRatingStandardNegativeSubmitDialogPortraitSlateGrey.prefab
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIAccountLogin/last_used_allows_slategrey.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Tools/common_error_dialog_box_yellow_g.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIAccountLogin/bg_facebook_slategrey.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Prefabs/AgreementSigning/AgreementSignListPortraitDialogYellowG.prefab
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIAccountSwitching/account_switching_icon_gamecenter_slate_grey.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIAccountSwitching/account_switching_icon_device_disable_yellow_g.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/AppRating/apprating_tick_yellow_g.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIProfileManagement/account_manager_vk_icon_yellow_g.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Tools/tool_cancel_slategrey.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Prefabs/AppRating/AppRatingStandardNegativeSubmitSuccessDialogPortraitYellowG.prefab
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIProfileManagement/account_manager_unrealname_icon_yellow_g.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIProfileManagement/account_manager_login_type_icon_slategrey.png
+- Assets/GPC/GPC.Base/Resources/GPCSDK/Animation/AppRating/AppRatingMinimizedDialogEnter.anim
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIAccountLogin/bg_google_pgs_yellow_g.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Prefabs/AndroidPermission/RationaleForShowSystemPermissionDialogYellowG.prefab
+- Assets/GPC/GPC.Base/Resources/GPCSDK/Animation/AgreementSigning/AgreementSignedDisagreeDialogEnter.anim
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/AgreementSigning/agreement_sign_checkbox_unselect_rect_yellow_g.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Prefabs/UIModuleRoot.prefab
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Prefabs/AgreementSigning/AgreementSignedDialogYellowG.prefab
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIProfileManagement/account_manager_userid_icon_slategrey.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/AgreementSigning/agreement_sign_europe_bottom_one_yellow_g.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/AppRating/apprating_tick_slategrey.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Browser/brower_loading.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Prefabs/YellowG/StyleType.prefab
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/AgreementSigning/agreement_sign_agree_pure_enable_yellow_g.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Browser/brower_back_white.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Prefabs/AppRating/AppRatingStandardNegativeSubmitDialogYellowG.prefab
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Tools/common_error_dialog_btn_yellow_g.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Tools/common_loading_yellow_g.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIProfileManagement/account_manager_wechat_icon_slategrey.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Browser/brower_error_icon.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Tools/account_bt_bg_hl_2_slategrey.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/AgreementSigning/agreement_sign_checkbox_select_slategrey.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/AppRating/apprating_smile_yellow_g.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIAccountLogin/bg_account_yellow_g.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/AgreementSigning/agreement_sign_checkbox_unselect_yellow_g.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIProfileManagement/account_manager_security_level_yellow_g.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Prefabs/Account/AccountUIAccountLoginPanelRootPortraitSlateGrey.prefab
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIAccountSwitching/account_switching_icon_xiaomi_yellow_g.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIAccountSwitching/account_switching_icon_device_light_slate_grey.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIAccountSwitching/account_switching_icon_wechat_yellow_g.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIAccountSwitching/account_switching_icon_huawei_slate_grey.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIAccountSwitching/account_switching_icon_gpc_yellow_g.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/AgreementSigning/agreement_sign_checkbox_unselect_rect_slategrey.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIProfileManagement/account_manager_bind_item_bind_slategrey.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIAccountLogin/bg_facebook_yellow_g.png
+- Assets/GPC/GPC.Base/Resources/GPCSDK/Animation/Tools/ErrorTipDialogEnter.anim
+- Assets/GPC/GPC.Base/Resources/GPCSDK/Animation/AndroidPermission/AndroidPermissionPanelExit.anim
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIAccountLogin/bg_vk_yellow_g.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Browser/brower_processbar_bg.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Prefabs/AndroidPermission/RationaleForShowSystemPermissionDialogPortraitYellowG.prefab
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Browser/brower_error_icon.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/AgreementSigning/agreement_sign_checkbox_select_rect_yellow_g.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Account/UIProfileManagement/account_manager_google_icon_yellow_g.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIProfileManagement/account_manager_samsung_icon_slategrey.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/Account/UIAccountLogin/bg_wechat_slategrey.png
+- Assets/GPC/GPC.Theme.SlateGrey/Resources/GPCSDK/Images/AgreementSigning/agreement_sign_agree_pure_enable_slategrey.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/AgreementSigning/agreement_sign_warning_yellow_g.png
+- Assets/GPC/GPC.Theme.YellowG/Resources/GPCSDK/Images/Browser/brower_close_white.png
+Dependencies: []

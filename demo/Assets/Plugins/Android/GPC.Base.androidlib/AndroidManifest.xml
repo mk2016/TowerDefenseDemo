@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools" package="com.gpc.sdk.unity.helper" android:versionCode="1" android:versionName="1.0">
+  <uses-sdk tools:overrideLibrary="com.google.firebase.auth,ru.rustore.sdk.reactive,ru.rustore.sdk.core,ru.rustore.sdk.metrics,ru.rustore.sdk.store.versionprovider,ru.rustore.sdk.user.profile,ru.rustore.sdk.activitylauncher,ru.rustore.sdk.analytics,ru.rustore.sdk.coreui,ru.rustore.sdk.billingclient,com.xiaomi.billingclient,com.vk.api.sdk,com.vk.sdk.api,com.vk.sdk.id,com.bun.miitmdid,com.huawei.hms.framework.common,com.huawei.hms.framework.network.grs,com.huawei.hmf.tasks,com.huawei.agconnect.core,com.huawei.android.hms.base,com.huawei.android.hms.hwid,com.huawei.android.hms.pay,com.huawei.android.hms.game,com.photoselectorforts,android.support.v4,com.amazonaws.mobile.auth.core,com.amazonaws.mobile.auth.userpools,com.amazonaws.mobile.client,android.support.compat,com.facebook.core,com.facebook.common,com.facebook.login,android.support.customtabs,android.support.coreui,android.support.coreutils,android.support.mediacompat,android.arch.lifecycle,android.support.v4,android.support.compat,com.twitter.sdk.android.tweetui,com.twitter.sdk.android.core,com.twitter.sdk.android.tweetcomposer,android.support.customtabs,com.linecorp.linesdk" />
+  <application android:name="com.gpc.sdk.unity.GlobalApplication" android:theme="@style/UnityThemeSelector" android:icon="@mipmap/app_icon" android:label="@string/app_name" android:isGame="true" android:networkSecurityConfig="@xml/network_security_config">
+    <!-- google play service configuration -->
+    <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version" />
+    <!-- google play service configuration end -->
+    <!-- FCM -->
+    <service android:name="com.gpc.sdk.unity.MyFirebaseMessagingService" android:exported="true">
+      <intent-filter>
+        <action android:name="com.google.firebase.MESSAGING_EVENT" />
+      </intent-filter>
+    </service>
+    <service android:name="com.gpc.wrapper.sdk.push.GPCFCMInstanceIDService" android:exported="true">
+      <intent-filter>
+        <action android:name="com.google.firebase.INSTANCE_ID_EVENT" />
+      </intent-filter>
+    </service>
+    <!--  FCM end -->
+  </application>
+  <!-- 请求网络连接  -->
+  <uses-permission android:name="android.permission.INTERNET" />
+  <queries>
+    <package android:name="com.android.vending" />
+  </queries>
+</manifest>

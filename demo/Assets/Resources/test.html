@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>文件选择和显示图片</title>
+    </head>
+    <body>
+        <button id="gpcSelectorButton">selectResource</button>
+        <p id="errorMessage"></p>
+        <!-- <div>
+            <p id="urlOutput"></p>
+            <img id="selectedImage" style="display:none;">
+        </div> -->
+        <p id="resultMessage"></p>
+        <p id="taskId">
+        <button id="cancelButton">cancel</button>
+        <script>
+            const gpcSelectorButton = document.getElementById('gpcSelectorButton');
+            const cancelButton = document.getElementById('cancelButton');
+            const errorMessage = document.getElementById('errorMessage');
+            const resultMessage = document.getElementById('resultMessage');
+    
+            var taskId = document.getElementById('taskId');
+            // const urlOutput = document.getElementById('urlOutput');
+            // const selectedImage = document.getElementById('selectedImage');
+            
+            gpcSelectorButton.addEventListener('click', async () => {
+                if (typeof window.gpcsdk_selectResource == 'function') {
+                    const token = "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiIsImtpZCI6ImU1In0.eyJ0eXBlIjoyLCJnd3QiOiIzNzEwZDE2NDY3ZGY3ZTYxODVlN2RlZDViNjE3MGM0MyIsInNldHRpbmdzIjp7InByb2plY3QiOiJzdXJ2ZXlcL2F0dGFjaFwvZGV2XC9zdXJ2ZXlfdXNka1wvIiwicmVnaW9uIjoiZ2xvYmFsX2NuIiwic3luY19yZWdpb25zIjpbImdsb2JhbCJdLCJwcml2YXRlIjp0cnVlLCJpbnRlZ3JhdGlvbnMiOnsicmVuYW1lIjp0cnVlLCJ0aW1lX3BhdGgiOiJNIiwiZXh0ZW5zaW9ucyI6WyJqcGciLCJqcGVnIiwicG5nIiwiYm1wIiwiZ2lmIiwiZG9jIiwiZG9jeCIsInBwdCIsInBwdHgiLCJ4bHMiLCJ4bHN4IiwicHBzIiwicGRmIiwid212IiwibXA0IiwiZmx2IiwiYXZpIiwicm12YiIsIm1wZyIsIm1rdiIsIm1vdiIsIm10cyJdfX0sImlzcyI6InN0b3JhZ2UiLCJleHAiOjE3NDI4NzA5MDYsImlhdCI6MTc0Mjg2NzMwNiwianRpIjoiUzY3RTIwQjZBQTIyOTgifQ.kw3rrPiJp02S6Qo1cuHKLqz3Ybtg61O9WGRXVWr3LO0";
+                    var jsonString = "{\"callback\":\"gpcsdk_callback\",\"token\":\""+token+"\"}";
+                    window.gpcsdk_selectResource(jsonString);
+                } else {
+                    errorMessage.innerText = 'gpcsdk_selectResource is not a function';
+                }
+            });
+
+            cancelButton.addEventListener('click', async () => {
+                if (typeof window.gpcsdk_selectResource_cancel == 'function') {
+                    var cancelTaskId = document.getElementById('taskId').innerText;
+                    var jsonString = "{\"task_id\":\""+ cancelTaskId +"\"}";
+                    window.gpcsdk_selectResource_cancel(jsonString);
+                } else {
+                    errorMessage.innerText = 'gpcsdk_selectResource_cancel is not a function';
+                }
+            });
+            
+            window.gpcsdk_callback = function (result) {
+                const decodeString = atob(result);
+                const originText = resultMessage.innerText;
+                resultMessage.innerText = originText + "\n" + decodeString;
+
+                var jsonObj = JSON.parse(decodeString);
+                taskId.innerText = jsonObj.task_id;
+            }
+        </script>
+    </body>
+</html>
+

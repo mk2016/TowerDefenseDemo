@@ -1,0 +1,72 @@
+buildscript {
+
+    repositories {
+        google()
+        jcenter()
+    }
+    dependencies {
+        classpath 'com.android.tools.build:gradle:3.4.0'
+    }
+}
+
+apply plugin: 'com.android.library'
+
+dependencies {
+    implementation ('com.google.android.gms:play-services-ads-identifier:17.0.0')
+    implementation 'androidx.appcompat:appcompat:1.1.0'
+    implementation 'androidx.cardview:cardview:1.0.0'
+    implementation 'androidx.browser:browser:1.2.0' // Facebook.Unity.Editor.AndroidSupportLibraryResolver.addSupportLibraryDependency
+    implementation 'androidx.legacy:legacy-support-v4:1.0.0' // Facebook.Unity.Editor.AndroidSupportLibraryResolver.addSupportLibraryDependency
+               
+    implementation 'com.xiaomi.billingclient:billing:1.0.9'
+    implementation(name:'lifecycle-viewmodel-ktx-2.4.1', ext:'aar')
+
+    //appsflyer
+    implementation('com.appsflyer:af-android-sdk:4.10.3@aar') {
+        exclude group: 'com.android.support:support-compat'
+    }
+}
+
+android {
+    compileSdkVersion 27
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    sourceSets {
+        main {
+            manifest.srcFile 'AndroidManifest.xml'
+            java.srcDirs = ['src']
+
+            aidl.srcDirs = ['src']
+            jniLibs.srcDirs = ['libs']
+            res.srcDirs = ['res']
+            assets.srcDirs = ['assets']
+        }
+
+
+        debug.setRoot('build-types/debug')
+        release.setRoot('build-types/release')
+    }
+
+    defaultConfig {
+        consumerProguardFiles 'proguard-project.txt'
+        multiDexEnabled true
+        minSdkVersion 14
+        targetSdkVersion 19
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-project.txt'
+        }
+
+    }
+
+    lintOptions {
+        abortOnError false
+    }
+}

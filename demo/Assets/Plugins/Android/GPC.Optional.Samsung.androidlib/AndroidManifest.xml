@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.gpc.sdk.option.samsung" android:versionCode="1" android:versionName="1.0">
+  <queries>
+    <!-- 三星商品-->
+    <package android:name="com.sec.android.app.samsungapps" />
+  </queries>
+  <!-- samsung pay Permissions -->
+  <uses-permission android:name="com.samsung.android.iap.permission.BILLING" />
+  <!-- samsung pay Permissions end -->
+</manifest>

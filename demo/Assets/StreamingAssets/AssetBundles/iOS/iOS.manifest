@@ -1,0 +1,7 @@
+ManifestFileVersion: 0
+CRC: 1154443911
+AssetBundleManifest:
+  AssetBundleInfos:
+    Info_0:
+      Name: sdkuimodule_ios
+      Dependencies: {}

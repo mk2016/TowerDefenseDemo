@@ -1,0 +1,102 @@
+{
+  "i18n": {
+    "onOff": true,
+    "customInfoPlistDesc": false,
+    "en": false,
+    "ar": false,
+    "de": false,
+    "es": false,
+    "fr": false,
+    "id": false,
+    "it": false,
+    "ja": false,
+    "ko": false,
+    "ms": false,
+    "pt": false,
+    "ru": false,
+    "th": false,
+    "tr": false,
+    "uk": false,
+    "vi": false,
+    "pl": false,
+    "zh-Hans": false,
+    "zh-Hant": false
+  },
+  "addPrivacyInfo": {
+    "onOff": false
+  },
+  "push": {
+    "onOff": false,
+    "appsflyerUninstall": true,
+    "usedUnityPlugin": false,
+    "richStyle": true,
+    "contentDebugProfile": null,
+    "contentReleaseProfile": null,
+    "contentProfilingProfile": null,
+    "contentRunningProfile": null,
+    "contentProfilingProfile_isDev": false,
+    "contentRunningProfile_isDev": true,
+    "serviceDebugProfile": null,
+    "serviceReleaseProfile": null,
+    "serviceProfilingProfile": null,
+    "serviceRunningProfile": null,
+    "serviceProfilingProfile_isDev": false,
+    "serviceRunningProfile_isDev": true
+  },
+  "signInWithApple": {
+    "onOff": false
+  },
+  "speechToText": {
+    "onOff": false,
+    "microsoft": false,
+    "google": false,
+    "googleapis": false
+  },
+  "fileSharing": {
+    "onOff": false
+  },
+  "iCloud": {
+    "onOff": false
+  },
+  "gameCenter": {
+    "onOff": false
+  },
+  "VKontakte": {
+    "onOff": false,
+    "VKAppId": null
+  },
+  "xcodeBuildFix": {
+    "onOff": false,
+    "xcode15AppsFlyer": false,
+    "miniTarget": false,
+    "removeMnoThumb": true,
+    "fixGoogleGRPC": true,
+    "swiftUI": false,
+    "fbsdkPodfile": false,
+    "runpathSearchPathAddSwiftLib": true,
+    "userFrameworks": false,
+    "runpathSearchPath": false,
+    "toolchainDir": false
+  },
+  "fixInputFieldBug": {
+    "onOff": false
+  },
+  "appConf": {
+    "onOff": true,
+    "appBundleId": "com.igg.sdkdemo",
+    "teamId": "QT4K5KS365",
+    "exemptEncryption": true,
+    "signProfile": true,
+    "debugProfile": "sdkdemo_dev",
+    "releaseProfile": "sdkdemo_Adhoc",
+    "profilingProfile": "sdkdemo_Adhoc",
+    "runningProfile": "sdkdemo_dev",
+    "profilingProfile_isDev": false,
+    "runningProfile_isDev": true
+  },
+  "facebook": {
+    "onOff": true,
+    "appId": "212915212149962",
+    "clientToken": "8835125fbf9ea1d56cc471a8f30430fd"
+  }
+}

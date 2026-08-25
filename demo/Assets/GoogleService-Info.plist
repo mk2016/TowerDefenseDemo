@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>CLIENT_ID</key>
+		<string>888213571477-g9dskgo2q9l25j03gareu1v17jv4h18k.apps.googleusercontent.com</string>
+		<key>REVERSED_CLIENT_ID</key>
+		<string>com.googleusercontent.apps.888213571477-g9dskgo2q9l25j03gareu1v17jv4h18k</string>
+		<key>ANDROID_CLIENT_ID</key>
+		<string>888213571477-bbbth8lutjgec6ju7h95076ok2fvtbn2.apps.googleusercontent.com</string>
+		<key>API_KEY</key>
+		<string>AIzaSyD9ZcphmlEqZkOaqUzfh9IONGVLlGi9We0</string>
+		<key>GCM_SENDER_ID</key>
+		<string>888213571477</string>
+		<key>PLIST_VERSION</key>
+		<string>1</string>
+		<key>BUNDLE_ID</key>
+		<string>com.igg.sdkdemo</string>
+		<key>PROJECT_ID</key>
+		<string>iggsdkdemo-203406</string>
+		<key>STORAGE_BUCKET</key>
+		<string>iggsdkdemo-203406.appspot.com</string>
+		<key>IS_ADS_ENABLED</key>
+		<false></false>
+		<key>IS_ANALYTICS_ENABLED</key>
+		<false></false>
+		<key>IS_APPINVITE_ENABLED</key>
+		<true></true>
+		<key>IS_GCM_ENABLED</key>
+		<true></true>
+		<key>IS_SIGNIN_ENABLED</key>
+		<true></true>
+		<key>GOOGLE_APP_ID</key>
+		<string>1:888213571477:ios:cf01a9cf70d7e2f9ccd89c</string>
+		<key>DATABASE_URL</key>
+		<string>https://iggsdkdemo-203406.firebaseio.com</string>
+	</dict>
+	
+</plist>

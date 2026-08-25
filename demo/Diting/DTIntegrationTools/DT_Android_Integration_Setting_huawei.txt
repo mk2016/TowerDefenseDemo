@@ -1,0 +1,122 @@
+{
+  "checkUnitySetting": {
+    "onOff": true
+  },
+  "mainActivity": {
+    "onOff": true
+  },
+  "hardwareAccelerated": {
+    "onOff": true
+  },
+  "fcm": {
+    "onOff": true,
+    "pushSmallIconPath": "Assets/GPC/GPC.Diting/Editor/GAME_RESOURCES/notification_small_icon.png",
+    "pushLargeIconPath": "Assets/GPC/GPC.Diting/Editor/GAME_RESOURCES/notification_large_icon.png",
+    "appsflyerUninstall": true,
+    "appsflyerOaid": true,
+    "isCustomMsgService": false,
+    "customMsgServiceJavaName": ""
+  },
+  "googlePlayLogin": {
+    "onOff": true,
+    "googleClientId": "321535022014-svnuaa6cecdlfstb151aoucs4vov96lh.apps.googleusercontent.com",
+    "googlePlayLoginSDK": true
+  },
+  "googlePlayPay": {
+    "onOff": true,
+    "googlePlayCoreV2": true,
+    "newReview": true,
+    "usedUMP": false
+  },
+  "huaweiPay": {
+    "onOff": true,
+    "huaweiAdsIdentifier": true
+  },
+  "wechatPay": {
+    "onOff": false,
+    "wechatAppId": "wxf3cba2d61b4a1e2e",
+    "wechatAppBundleId": "com.igg.android.kingdomsmobile"
+  },
+  "speechToText": {
+    "onOff": true,
+    "microsoft": true,
+    "google": true
+  },
+  "readExternalStorage": {
+    "onOff": false
+  },
+  "recordAudio": {
+    "onOff": true
+  },
+  "VKontakte": {
+    "onOff": true,
+    "VKAppId": "51614024",
+    "newSdk": true
+  },
+  "xiaomiPay": {
+    "onOff": false,
+    "isTest": true
+  },
+  "samsung": {
+    "onOff": false
+  },
+  "permission": {
+    "onOff": true,
+    "googleGmsAdId": true,
+    "accessNetworkState": true,
+    "accessWifiState": true,
+    "postNotification": true,
+    "camera": true,
+    "recordAudio": true,
+    "readMediaAudio": true,
+    "readCalendar": true,
+    "writeCalendar": true,
+    "readExternalStorage": true,
+    "billing": true,
+    "tip": false,
+    "readMediaVisualUserSelected": false,
+    "readMediaImages": false,
+    "readMediaVideo": false,
+    "writeExternalStorage": false
+  },
+  "videoPreview": {
+    "onOff": true
+  },
+  "passportWebOrientation": {
+    "onOff": true
+  },
+  "googlePlayGameService": {
+    "onOff": true,
+    "gameServicesProjectId": "321535022014"
+  },
+  "debuggable": {
+    "onOff": true
+  },
+  "fixBuild": {
+    "onOff": false,
+    "removeManifestPackage": false,
+    "gradleAddNamespace": false
+  },
+  "facebook": {
+    "onOff": true,
+    "appId": "212915212149962",
+    "clientToken": "8835125fbf9ea1d56cc471a8f30430fd"
+  },
+  "adConfig": {
+    "onOff": true,
+    "channelFlagText": "huawei"
+  },
+  "mainlandChina": {
+    "onOff": false,
+    "usePaySubModule": false,
+    "wechatPay": true,
+    "wechatAppId": "wxf3cba2d61b4a1e2e",
+    "wechatAppBundleId": "com.igg.android.kingdomsmobile",
+    "alipay": true
+  },
+  "ruStore": {
+    "onOff": false,
+    "addGradle": true,
+    "addSchme": "ocean"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "i18n": {
+    "onOff": true,
+    "customInfoPlistDesc": true,
+    "en": true,
+    "ar": true,
+    "de": true,
+    "es": true,
+    "fr": true,
+    "id": true,
+    "it": true,
+    "ja": true,
+    "ko": true,
+    "ms": true,
+    "pt": true,
+    "ru": true,
+    "th": true,
+    "tr": true,
+    "uk": true,
+    "vi": true,
+    "pl": true,
+    "zh-Hans": true,
+    "zh-Hant": true
+  },
+  "push": {
+    "onOff": true,
+    "appsflyerUninstall": true,
+    "usedUnityPlugin": false,
+    "richStyle": true,
+    "contentDebugProfile": "sdkdemo_NotificationContent_Dev",
+    "contentReleaseProfile": "sdkdemo_NotificationContent_Adhoc",
+    "contentProfilingProfile": "sdkdemo_NotificationContent_Adhoc",
+    "contentRunningProfile": "sdkdemo_NotificationContent_Dev",
+    "contentProfilingProfile_isDev": false,
+    "contentRunningProfile_isDev": true,
+    "serviceDebugProfile": "sdkdemo_NotificationService_Dev",
+    "serviceReleaseProfile": "sdkdemo_NotificationService_Adhoc",
+    "serviceProfilingProfile": "sdkdemo_NotificationService_Adhoc",
+    "serviceRunningProfile": "sdkdemo_NotificationService_Dev",
+    "serviceProfilingProfile_isDev": false,
+    "serviceRunningProfile_isDev": true
+  },
+  "signInWithApple": {
+    "onOff": true
+  },
+  "speechToText": {
+    "onOff": false,
+    "microsoft": false,
+    "google": false,
+    "googleapis": false
+  },
+  "fileSharing": {
+    "onOff": true
+  },
+  "iCloud": {
+    "onOff": true
+  },
+  "gameCenter": {
+    "onOff": true
+  },
+  "VKontakte": {
+    "onOff": true,
+    "VKAppId": "51614024"
+  },
+  "xcodeBuildFix": {
+    "onOff": true,
+    "xcode15AppsFlyer": true,
+    "miniTarget": true,
+    "removeMnoThumb": true,
+    "fixGoogleGRPC": true,
+    "swiftUI": true,
+    "fbsdkPodfile": true,
+    "runpathSearchPathAddSwiftLib": true,
+    "userFrameworks": false,
+    "runpathSearchPath": false,
+    "toolchainDir": false
+  },
+  "addPrivacyInfo": {
+    "onOff": true
+  },
+  "fixInputFieldBug": {
+    "onOff": true
+  },
+  "firebase": {
+    "onOff": false,
+    "firebaseTest": false
+  },
+  "facebook": {
+    "onOff": true,
+    "appId": "212915212149962",
+    "clientToken": "8835125fbf9ea1d56cc471a8f30430fd"
+  },
+  "appConf": {
+    "onOff": true,
+    "appBundleId": "com.igg.sdkdemo",
+    "teamId": "QT4K5KS365",
+    "exemptEncryption": true,
+    "signProfile": true,
+    "debugProfile": "sdkdemo_dev",
+    "releaseProfile": "sdkdemo_Adhoc",
+    "profilingProfile": "sdkdemo_Adhoc",
+    "runningProfile": "sdkdemo_dev",
+    "profilingProfile_isDev": false,
+    "runningProfile_isDev": true
+  }
+}

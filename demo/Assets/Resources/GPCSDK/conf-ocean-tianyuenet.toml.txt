@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<config>
+    <serial-number>0</serial-number>
+    <date>2024-05-15 13:15:11</date>
+    <dependency>
+        <product>
+            <name>gpcsdk-unity</name>
+            <minimum-version>0.15.0</minimum-version>
+        </product>
+        <product>
+            <name>gpcsdk-android</name>
+            <minimum-version>2.17.0</minimum-version>
+        </product>
+        <product>
+            <name>gpcsdk-ios</name>
+            <minimum-version>2.18.0</minimum-version>
+        </product>
+        <product>
+            <name>operations-sdk-android</name>
+            <minimum-version>1.14.0</minimum-version>
+        </product>
+        <product>
+            <name>operations-sdk-ios</name>
+            <minimum-version>1.13.0</minimum-version>
+        </product>
+    </dependency>
+    <data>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</data>
+</config>
